@@ -42,9 +42,11 @@ async function main() {
     for (const pos of ['top', 'base']) {
       const [lat, lon, elev] = s[pos];
       try {
-        const j = await getJson(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&elevation=${elev}&hourly=snow_depth&past_days=45&forecast_days=10&timezone=Asia%2FTokyo`);
-        const by = new Map(); j.hourly.time.forEach((t, i) => { const v = j.hourly.snow_depth[i]; if (v != null) by.set(t.slice(0, 10), Math.max(by.get(t.slice(0, 10)) ?? 0, Math.round(v * 100))); });
-        model[k][pos] = { elev, days: [...by.entries()] };
+        const j = await getJson(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&elevation=${elev}&hourly=snow_depth,snowfall&past_days=45&forecast_days=10&timezone=Asia%2FTokyo`);
+        // [date, deepest depth cm, snowfall cm in hours already past (Japan time)]
+        const by = new Map(), fall = new Map(), nowJst = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 13);
+        j.hourly.time.forEach((t, i) => { const d = t.slice(0, 10), v = j.hourly.snow_depth[i], f = (j.hourly.snowfall || [])[i]; if (v != null) by.set(d, Math.max(by.get(d) ?? 0, Math.round(v * 100))); if (t.slice(0, 13) <= nowJst && f != null) fall.set(d, (fall.get(d) || 0) + f); });
+        model[k][pos] = { elev, days: [...by.entries()].map(([d, cm]) => [d, cm, fall.has(d) ? Math.round(fall.get(d) * 10) / 10 : null]) };
       } catch (e) { console.log('depth', k, pos, e.message); model[k][pos] = (prevD && prevD.model && prevD.model[k] && prevD.model[k][pos]) || { elev, days: [] }; }
       await sleep(800);
     }
