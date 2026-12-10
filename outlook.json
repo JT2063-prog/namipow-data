@@ -1,0 +1,34 @@
+{
+  "v": 1,
+  "written": "2026-12-10T09:20:00Z",
+  "writtenLabel": "Thu 10 Dec",
+  "week": { "from": "2026-12-14", "to": "2026-12-20", "label": "Mon 14 – Sun 20 Dec" },
+  "headline": "One cold snap, then mild again",
+  "story": "A front on Monday brings the week’s only real snow, best in Hakuba. Tuesday and Wednesday are the coldest days of the season so far: firm, crisp groomers. Thursday turns mild with rain up to about 1,400 m, and a little snow returns up high on Friday. JMA expects the mild spell to settle in from about the 16th.",
+  "agree": "mostly agree",
+  "days": [
+    { "d": "2026-12-14", "icon": "snow", "word": "Snow", "note": "front" },
+    { "d": "2026-12-15", "icon": "cold", "word": "Deep cold", "note": "−17° up top" },
+    { "d": "2026-12-16", "icon": "cold", "word": "Cold, dry", "note": "−11°" },
+    { "d": "2026-12-17", "icon": "rain", "word": "Mild, wet", "note": "rain to 1,400 m" },
+    { "d": "2026-12-18", "icon": "snow", "word": "Light snow", "note": "up high" },
+    { "d": "2026-12-19", "icon": "cloud", "word": "Settled", "note": "" },
+    { "d": "2026-12-20", "icon": "unknown", "word": "Beyond models", "note": "" }
+  ],
+  "mountains": {
+    "happo": { "cm": 17, "low": 6, "high": 40, "flakes": 2, "note": "Monday refresh, best of the four", "best": ["Tue: fresh snow and cold", "Wed: bluebird, firm"], "skip": ["Thu: rain on the middle of the mountain"] },
+    "goryu": { "cm": 9, "low": 3, "high": 33, "flakes": 2, "note": "Monday, lighter than Happo", "best": ["Tue: fresh snow and cold", "Wed: bluebird, firm"], "skip": ["Thu: rain below about 1,400 m"] },
+    "nozawa": { "cm": 12, "low": 1, "high": 34, "flakes": 2, "note": "Mon + Fri, top half only", "best": ["Tue: cold, top half", "Fri afternoon: fresh up high"], "skip": ["Thu: wet low down"] },
+    "shiga": { "cm": 5, "low": 1, "high": 17, "flakes": 1, "note": "Little snow, coldest, snowmaking", "best": ["Tue–Wed: coldest, best snowmaking"], "skip": ["Thu: milder, damp"] }
+  },
+  "sources": [
+    { "name": "NamiPow models", "kind": "model", "date": "10 Dec", "call": "Monday’s front is the week’s only real snow; Hakuba gets the most (Happo about 13 cm on Monday).", "url": null, "mountains": ["all"] },
+    { "name": "JMA 1-month outlook", "kind": "official", "date": "10 Dec", "call": "Cold won’t last: warm from about 16 Dec into the New Year; snowfall below normal on the Japan Sea side.", "url": "https://www.jma.go.jp/bosai/season/", "mountains": ["all"] },
+    { "name": "PeakVisor (ECMWF)", "kind": "forecaster", "date": "7 Dec", "call": "Last call: Hakuba led, with up to 20 cm in Nagano by 9 Dec.", "url": "https://peakvisor.com/snow-report/japan", "mountains": ["all"] },
+    { "name": "OpenSnow", "kind": "forecaster", "date": "4 Dec", "call": "Last call: rounds of rain on Honshu through about 11 Dec.", "url": "https://opensnow.com/dailysnow/japan/post/45360", "mountains": ["all"] },
+    { "name": "SnowBrains", "kind": "forecaster", "date": "wk of 7 Dec", "call": "Last call: Happo-one 30–52 cm up high, snow line 900–1,300 m; rain or wet snow low on Nozawa.", "url": null, "mountains": ["happo", "goryu", "nozawa"] },
+    { "name": "Japow-now", "kind": "report", "date": "to 9 Dec", "call": "Season so far: Hakuba 68 cm (average 28), Nozawa 23 cm (average 38).", "url": "https://www.japow-now.com/en/outlook", "mountains": ["happo", "goryu", "nozawa"] },
+    { "name": "Grasshopper", "kind": "none", "date": "—", "call": "Weekly Japan forecasts start in mid-December.", "url": "https://www.mountainwatch.com/Snow-news/the-grasshoppers-2026-27-snow-season-outlook-super-el-nino-points-to-average-to-below-average-winter/", "mountains": ["all"] }
+  ],
+  "track": []
+}
