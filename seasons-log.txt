@@ -3,28 +3,40 @@ candidates 南小谷(1090,a,467m,100000) 小谷(1411,a,550m,100010) 野沢温泉
 happo nearest 白馬 2.6km, 南小谷 13.1km, 小谷 16.3km, 大町 19.3km
 test 白馬 has snow depth
 goryu nearest 白馬 4.5km, 大町 15.8km, 南小谷 16.3km, 小谷 19.4km
+iwatake nearest 白馬 2.1km, 南小谷 10.1km, 小谷 13.2km, 大町 21.7km
+tsugaike nearest 白馬 5.9km, 南小谷 6.8km, 小谷 10.1km, 大町 25.4km
+cortina nearest 南小谷 3.1km, 小谷 6.4km, 白馬 8.9km, 信濃町 27.8km
+test 南小谷 no snow depth
+test 小谷 has snow depth
 nozawa nearest 野沢温泉 1.2km, 飯山 8.1km, 信濃町 25.4km, 菅平 44.7km
 test 野沢温泉 has snow depth
 shiga nearest 菅平 24.8km, 飯山 19.0km, 野沢温泉 21.2km, 信濃町 26.1km
 test 菅平 has snow depth
+小谷 2020-21 181 days
+小谷 2021-22 176 days
+小谷 2022-23 181 days
+小谷 2023-24 182 days
+小谷 2024-25 181 days
+小谷 2025-26 181 days
+小谷 2026-27 46 days
 白馬 2020-21 181 days
 白馬 2021-22 181 days
 白馬 2022-23 181 days
 白馬 2023-24 182 days
 白馬 2024-25 181 days
 白馬 2025-26 181 days
-白馬 2026-27 45 days
+白馬 2026-27 46 days
 野沢温泉 2020-21 181 days
 野沢温泉 2021-22 181 days
 野沢温泉 2022-23 181 days
 野沢温泉 2023-24 182 days
 野沢温泉 2024-25 181 days
 野沢温泉 2025-26 181 days
-野沢温泉 2026-27 45 days
+野沢温泉 2026-27 46 days
 菅平 2020-21 181 days
 菅平 2021-22 181 days
 菅平 2022-23 181 days
 菅平 2023-24 182 days
 菅平 2024-25 181 days
 菅平 2025-26 181 days
-菅平 2026-27 45 days
+菅平 2026-27 46 days
