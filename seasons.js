@@ -9,7 +9,8 @@ const BASE = 'https://www.data.jma.go.jp/obd/stats/etrn/';
 const PREC = 48; // Nagano
 // Shiga has no JMA station; Sugadaira (1,253 m, ~25 km) is the nearest high plateau station.
 const PREFER = { shiga: '菅平' };
-const MOUNTAINS = { happo: [36.697, 137.833], goryu: [36.665, 137.833], nozawa: [36.922, 138.444], shiga: [36.722, 138.469] };
+// Where to look for the nearest station: each mountain's base, from the one list of mountains.
+const MOUNTAINS = Object.fromEntries(require('./lib/resorts').RESORTS.map(r => [r.key, r.station]));
 const SEASONS = 7, MONTHS = [11, 12, 1, 2, 3, 4];
 const log = [];
 const say = (...a) => { const s = a.join(' '); console.log(s); log.push(s); };

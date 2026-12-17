@@ -6,13 +6,10 @@
 const fs = require('fs');
 const FC = require('./lib/forecast');
 const MET = require('./lib/metno');
-const RESORTS = [['happo', 'Happo-one'], ['goryu', 'Hakuba47 & Goryu'], ['nozawa', 'Nozawa'], ['shiga', 'Shiga Kogen']];
-const SPOTS = {
-  happo: { top: [36.698, 137.792, 1831], base: [36.697, 137.833, 760] },
-  goryu: { top: [36.663, 137.800, 1676], base: [36.665, 137.833, 750] },
-  nozawa: { top: [36.921, 138.428, 1650], base: [36.922, 138.444, 565] },
-  shiga: { top: [36.665, 138.528, 2307], base: [36.722, 138.469, 1415] }
-};
+// The one list of mountains (same file as the app's lib/resorts.js).
+const RZ = require('./lib/resorts').RESORTS;
+const RESORTS = RZ.map(r => [r.key, r.name]);
+const SPOTS = Object.fromEntries(RZ.map(r => [r.key, r.spots]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 async function getJson(u) { const r = await fetch(u, { signal: AbortSignal.timeout(20000) }); const j = await r.json(); if (j.error || !r.ok) throw new Error(j.reason || 'HTTP ' + r.status); return j; }
 async function main() {
@@ -52,9 +49,9 @@ async function main() {
     }
   }
   // Official readings straight from the resorts, and a running daily history of the top reading.
-  const official = { happo: [], goryu: [], nozawa: [], shiga: [] };
+  const official = Object.fromEntries(RZ.map(r => [r.key, []]));
   try { const NZ = require('./lib/nozawa'); official.nozawa = (await NZ.getNozawa()).depth || []; } catch (e) { console.log('nozawa', e.message); }
-  try { const HK = require('./lib/hakuba'); const h = await HK.getHakuba(); official.happo = h.happoDepth || []; official.goryu = (h.goryuDepth || []).concat((h.h47Depth || []).map(x => Object.assign({}, x, { name: 'Hakuba47 ' + x.name }))); } catch (e) { console.log('hakuba', e.message); }
+  try { const HK = require('./lib/hakuba'); const h = await HK.getHakuba(); official.happo = h.happoDepth || []; official.goryu = (h.goryuDepth || []).concat((h.h47Depth || []).map(x => Object.assign({}, x, { name: 'Hakuba47 ' + x.name }))); for (const r of RZ) if (r.hv.length && !official[r.key].length && r.key !== 'goryu') official[r.key] = h[r.key + 'Depth'] || []; } catch (e) { console.log('hakuba', e.message); }
   try { const SG = require('./lib/shiga'); const s = await SG.getShiga(); if (s.live) official.shiga = s.areas.filter(a => a.snow != null).map(a => ({ name: a.name, elev: a.hi, cm: a.snow, updated: null })); } catch (e) { console.log('shiga', e.message); }
   const history = (prevD && prevD.history) || {};
   for (const [k, r] of Object.entries(official)) {
