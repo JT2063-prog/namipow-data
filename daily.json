@@ -1,0 +1,530 @@
+{
+ "v": 1,
+ "written": "2026-12-18T23:45:00Z",
+ "writtenLabel": "Sat 19 Dec 10:45",
+ "headline": "Dry to Christmas, then a snowy 25–28 Dec",
+ "story": "A small top-up Saturday night into Sunday (roughly 10–15 cm up high in Hakuba), then dry and mild until Christmas Eve. From 25 Dec a colder northwesterly pattern brings snow most days through the 28th. Three of the five models (ECMWF, GFS, GEM) show it well; Japan’s own JMA model shows much less, so the plain model average undersells it. It is still 6–9 days out, so amounts can change a lot.",
+ "mountains": {
+  "happo": {
+   "total10": 81,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 4,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 11,
+     "low": 1,
+     "high": 14,
+     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 20,
+     "low": 3,
+     "high": 22,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 17,
+     "low": 1,
+     "high": 22,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 9,
+     "low": 0,
+     "high": 13,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 20,
+     "low": 0,
+     "high": 27,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Light top-up Sat night–Sun, dry to Christmas, then a run of snow days 25–28 Dec."
+  },
+  "goryu": {
+   "total10": 59,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 1,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 12,
+     "low": 1,
+     "high": 16,
+     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 14,
+     "low": 3,
+     "high": 21,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 8,
+     "low": 0,
+     "high": 11,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 8,
+     "low": 0,
+     "high": 13,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 16,
+     "low": 0,
+     "high": 21,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Same pattern as Happo but less on the models for Goryu’s top; 28 Dec looks best."
+  },
+  "iwatake": {
+   "total10": 77,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 4,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 11,
+     "low": 1,
+     "high": 14,
+     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 16,
+     "low": 0,
+     "high": 22,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 17,
+     "low": 1,
+     "high": 22,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 9,
+     "low": 0,
+     "high": 13,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 20,
+     "low": 0,
+     "high": 27,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Lower mountain (1,289 m): the storm days matter most; 28 Dec looks best."
+  },
+  "tsugaike": {
+   "total10": 93,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 4,
+     "low": 1,
+     "high": 5
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 11,
+     "low": 2,
+     "high": 11,
+     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 22,
+     "low": 3,
+     "high": 27,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 20,
+     "low": 3,
+     "high": 23,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 16,
+     "low": 0,
+     "high": 20,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 20,
+     "low": 2,
+     "high": 27,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Best of Hakuba on these numbers: four snow days in a row from 25 Dec."
+  },
+  "cortina": {
+   "total10": 89,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 4,
+     "low": 1,
+     "high": 8
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 11,
+     "low": 2,
+     "high": 14,
+     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 18,
+     "low": 2,
+     "high": 22,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 20,
+     "low": 3,
+     "high": 23,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 16,
+     "low": 0,
+     "high": 20,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 20,
+     "low": 2,
+     "high": 27,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Needs this storm to open; 25–28 Dec could finally bring enough snow."
+  },
+  "nozawa": {
+   "total10": 57,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 1,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 4,
+     "low": 1,
+     "high": 14
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 6,
+     "low": 1,
+     "high": 11,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 27,
+     "low": 5,
+     "high": 40,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 14,
+     "low": 0,
+     "high": 21,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 5,
+     "low": 0,
+     "high": 7,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Main snow on 26 Dec; models range widely (5–40 cm that day)."
+  },
+  "shiga": {
+   "total10": 31,
+   "vsModels": "above the models’ middle",
+   "days": [
+    {
+     "date": "2026-12-19",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-20",
+     "cm": 3,
+     "low": 0,
+     "high": 14
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 6,
+     "low": 2,
+     "high": 8,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 13,
+     "low": 0,
+     "high": 19,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 4,
+     "low": 0,
+     "high": 6
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 5,
+     "low": 0,
+     "high": 7,
+     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+    }
+   ],
+   "note": "Smaller amounts; 26 Dec is the day to watch."
+  }
+ },
+ "sources": [
+  {
+   "name": "Models (ECMWF, GFS, GEM, JMA, ICON)",
+   "date": "2026-12-19",
+   "call": "ECMWF, GFS and GEM put 25–28 Dec down as snowy; JMA keeps it light; ICON stops at about 7 days.",
+   "url": null
+  },
+  {
+   "name": "Snow-Forecast.com (Happo-one, top)",
+   "date": "2026-12-19",
+   "call": "About 14 cm Saturday night to Sunday, then nothing to 24 Dec; days 7+ are behind its sign-up.",
+   "url": "https://www.snow-forecast.com/resorts/Happo-One/6day/top"
+  },
+  {
+   "name": "SnowBrains",
+   "date": "2026-12-17",
+   "call": "Central Honshu mostly dry through Christmas Day, with a better chance of widespread snow the following weekend.",
+   "url": "https://snowbrains.com/snowbrains-forecast-japans-best-powder-comes-sunday-as-hokkaido-winds-ease-and-honshu-fills-in/"
+  }
+ ]
+}
