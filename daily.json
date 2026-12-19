@@ -1,26 +1,20 @@
 {
  "v": 1,
- "written": "2026-12-18T23:45:00Z",
- "writtenLabel": "Sat 19 Dec 08:45 JST",
- "headline": "Dry to Christmas, then a snowy 25–28 Dec",
- "story": "A small top-up Saturday night into Sunday (roughly 10–15 cm up high in Hakuba), then dry and mild until Christmas Eve. From 25 Dec a colder northwesterly pattern brings snow most days through the 28th. Three of the five models (ECMWF, GFS, GEM) show it well; Japan’s own JMA model shows much less, so the plain model average undersells it. It is still 6–9 days out, so amounts can change a lot.",
+ "written": "2026-12-19T20:43:00Z",
+ "writtenLabel": "Sun 20 Dec 05:43 JST",
+ "headline": "Snow today, dry to Christmas, cold snow 25–29 Dec",
+ "story": "Snow falls today across Hakuba, Nozawa and Shiga, about 8–13 cm up high, then it clears and turns mild from Monday to Christmas Eve. Christmas Day starts mild with some rain lower down, then a cold northwesterly pattern sets in from Christmas night, bringing snow most days to the 29th. ECMWF and GFS show this much more strongly than JMA and ICON, and OpenSnow and local forecasters also expect it, so our call sits above the plain model middle. It is 5–9 days out, so amounts can still change a lot.",
  "mountains": {
   "happo": {
-   "total10": 81,
+   "total10": 87,
    "vsModels": "above the models’ middle",
+   "note": "Top-up today, dry and mild 21–24 Dec, then snow from Christmas night with the coldest, best snow 26–29 Dec.",
    "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 4,
-     "low": 0,
-     "high": 4
-    },
     {
      "date": "2026-12-20",
      "cm": 11,
-     "low": 1,
-     "high": 14,
-     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+     "low": 5,
+     "high": 19
     },
     {
      "date": "2026-12-21",
@@ -38,7 +32,7 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 0
+     "high": 3
     },
     {
      "date": "2026-12-24",
@@ -48,57 +42,57 @@
     },
     {
      "date": "2026-12-25",
-     "cm": 20,
-     "low": 3,
-     "high": 22,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 23,
+     "low": 7,
+     "high": 33,
+     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
     },
     {
      "date": "2026-12-26",
-     "cm": 17,
-     "low": 1,
-     "high": 22,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 14,
+     "low": 0,
+     "high": 23,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-27",
-     "cm": 9,
-     "low": 0,
-     "high": 13,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 15,
+     "low": 1,
+     "high": 28,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-28",
-     "cm": 20,
+     "cm": 11,
      "low": 0,
-     "high": 27,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "high": 21,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 13,
+     "low": 2,
+     "high": 23,
+     "why": "Day 10: same cold pattern, but low confidence"
     }
-   ],
-   "note": "Light top-up Sat night–Sun, dry to Christmas, then a run of snow days 25–28 Dec."
+   ]
   },
   "goryu": {
-   "total10": 59,
+   "total10": 64,
    "vsModels": "above the models’ middle",
+   "note": "Same pattern as Happo but the models are drier here; 27 Dec looks the best day.",
    "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 1,
-     "low": 0,
-     "high": 4
-    },
     {
      "date": "2026-12-20",
      "cm": 12,
-     "low": 1,
-     "high": 16,
-     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+     "low": 6,
+     "high": 21
     },
     {
      "date": "2026-12-21",
      "cm": 0,
      "low": 0,
-     "high": 1
+     "high": 0
     },
     {
      "date": "2026-12-22",
@@ -110,67 +104,67 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 0
+     "high": 3
     },
     {
      "date": "2026-12-24",
      "cm": 0,
      "low": 0,
-     "high": 2
+     "high": 0
     },
     {
      "date": "2026-12-25",
-     "cm": 14,
-     "low": 3,
-     "high": 21,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 13,
+     "low": 6,
+     "high": 31,
+     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
     },
     {
      "date": "2026-12-26",
-     "cm": 8,
+     "cm": 6,
      "low": 0,
      "high": 11,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-27",
-     "cm": 8,
+     "cm": 16,
      "low": 0,
-     "high": 13,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "high": 29,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-28",
-     "cm": 16,
+     "cm": 8,
      "low": 0,
-     "high": 21,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    }
-   ],
-   "note": "Same pattern as Happo but less on the models for Goryu’s top; 28 Dec looks best."
-  },
-  "iwatake": {
-   "total10": 77,
-   "vsModels": "above the models’ middle",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 4,
-     "low": 0,
-     "high": 9
+     "high": 13,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
-     "date": "2026-12-20",
-     "cm": 11,
+     "date": "2026-12-29",
+     "cm": 9,
      "low": 1,
-     "high": 14,
-     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+     "high": 15,
+     "why": "Day 10: same cold pattern, but low confidence"
+    }
+   ]
+  },
+  "iwatake": {
+   "total10": 71,
+   "vsModels": "above the models’ middle",
+   "note": "Lower mountain (1,289 m): Christmas Day may start wet, but 26–29 Dec turn cold enough for good snow.",
+   "days": [
+    {
+     "date": "2026-12-20",
+     "cm": 10,
+     "low": 4,
+     "high": 19
     },
     {
      "date": "2026-12-21",
      "cm": 0,
      "low": 0,
-     "high": 1
+     "high": 0
     },
     {
      "date": "2026-12-22",
@@ -182,7 +176,7 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 0
+     "high": 1
     },
     {
      "date": "2026-12-24",
@@ -192,129 +186,129 @@
     },
     {
      "date": "2026-12-25",
-     "cm": 16,
+     "cm": 8,
+     "low": 2,
+     "high": 27
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 14,
+     "low": 2,
+     "high": 23,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 15,
+     "low": 1,
+     "high": 28,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 11,
      "low": 0,
-     "high": 22,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "high": 21,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 13,
+     "low": 1,
+     "high": 23,
+     "why": "Day 10: same cold pattern, but low confidence"
+    }
+   ]
+  },
+  "tsugaike": {
+   "total10": 105,
+   "vsModels": "above the models’ middle",
+   "note": "Snowiest of Hakuba: about 13 cm today, then four snow days in a row from 25 Dec, biggest on the 27th.",
+   "days": [
+    {
+     "date": "2026-12-20",
+     "cm": 13,
+     "low": 4,
+     "high": 18,
+     "why": "Snow-Forecast has 18 cm for Sunday; models 4–17"
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 3
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 23,
+     "low": 9,
+     "high": 33,
+     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
     },
     {
      "date": "2026-12-26",
      "cm": 17,
-     "low": 1,
-     "high": 22,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 9,
-     "low": 0,
-     "high": 13,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 20,
-     "low": 0,
-     "high": 27,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    }
-   ],
-   "note": "Lower mountain (1,289 m): the storm days matter most; 28 Dec looks best."
-  },
-  "tsugaike": {
-   "total10": 93,
-   "vsModels": "above the models’ middle",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 4,
-     "low": 1,
-     "high": 5
-    },
-    {
-     "date": "2026-12-20",
-     "cm": 11,
-     "low": 2,
-     "high": 11,
-     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
-     "high": 2
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 22,
-     "low": 3,
-     "high": 27,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 20,
      "low": 3,
      "high": 23,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-27",
-     "cm": 16,
-     "low": 0,
-     "high": 20,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 29,
+     "low": 1,
+     "high": 39,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-28",
-     "cm": 20,
-     "low": 2,
-     "high": 27,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    }
-   ],
-   "note": "Best of Hakuba on these numbers: four snow days in a row from 25 Dec."
-  },
-  "cortina": {
-   "total10": 89,
-   "vsModels": "above the models’ middle",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 4,
+     "cm": 11,
      "low": 1,
-     "high": 8
+     "high": 21,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
+     "date": "2026-12-29",
+     "cm": 12,
+     "low": 3,
+     "high": 23,
+     "why": "Day 10: same cold pattern, but low confidence"
+    }
+   ]
+  },
+  "cortina": {
+   "total10": 97,
+   "vsModels": "above the models’ middle",
+   "note": "Needs this storm to open fully; 25–27 Dec could bring about 60 cm in three days.",
+   "days": [
+    {
      "date": "2026-12-20",
-     "cm": 11,
-     "low": 2,
-     "high": 14,
-     "why": "Snow-Forecast and SnowBrains agree: Sat night into Sun"
+     "cm": 10,
+     "low": 4,
+     "high": 19
     },
     {
      "date": "2026-12-21",
      "cm": 0,
      "low": 0,
-     "high": 1
+     "high": 0
     },
     {
      "date": "2026-12-22",
@@ -326,7 +320,7 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 0
+     "high": 1
     },
     {
      "date": "2026-12-24",
@@ -337,120 +331,120 @@
     {
      "date": "2026-12-25",
      "cm": 18,
-     "low": 2,
-     "high": 22,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "low": 8,
+     "high": 28
     },
     {
      "date": "2026-12-26",
-     "cm": 20,
+     "cm": 17,
      "low": 3,
      "high": 23,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-27",
-     "cm": 16,
-     "low": 0,
-     "high": 20,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 29,
+     "low": 1,
+     "high": 39,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-28",
-     "cm": 20,
-     "low": 2,
-     "high": 27,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 11,
+     "low": 1,
+     "high": 21,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 12,
+     "low": 3,
+     "high": 23,
+     "why": "Day 10: same cold pattern, but low confidence"
     }
-   ],
-   "note": "Needs this storm to open; 25–28 Dec could finally bring enough snow."
+   ]
   },
   "nozawa": {
-   "total10": 57,
+   "total10": 46,
    "vsModels": "above the models’ middle",
+   "note": "A few cm today, then Christmas night may start as rain; 26 Dec is the main snow day.",
    "days": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-20",
+     "cm": 8,
+     "low": 2,
+     "high": 14
+    },
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 1
+    },
+    {
+     "date": "2026-12-24",
      "cm": 1,
      "low": 0,
-     "high": 4
-    },
-    {
-     "date": "2026-12-20",
-     "cm": 4,
-     "low": 1,
-     "high": 14
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
      "high": 1
     },
     {
      "date": "2026-12-25",
-     "cm": 6,
-     "low": 1,
-     "high": 11,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 27,
-     "low": 5,
-     "high": 40,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 14,
-     "low": 0,
-     "high": 21,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 5,
-     "low": 0,
-     "high": 7,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
-    }
-   ],
-   "note": "Main snow on 26 Dec; models range widely (5–40 cm that day)."
-  },
-  "shiga": {
-   "total10": 31,
-   "vsModels": "above the models’ middle",
-   "days": [
-    {
-     "date": "2026-12-19",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-20",
      "cm": 3,
      "low": 0,
-     "high": 14
+     "high": 13
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 15,
+     "low": 3,
+     "high": 28,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 10,
+     "low": 0,
+     "high": 18,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 2,
+     "low": 0,
+     "high": 4,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 7,
+     "low": 0,
+     "high": 26,
+     "why": "Day 10: same cold pattern, but low confidence"
+    }
+   ]
+  },
+  "shiga": {
+   "total10": 33,
+   "vsModels": "above the models’ middle",
+   "note": "Smaller amounts on the east side; light snow most days 25–27 Dec.",
+   "days": [
+    {
+     "date": "2026-12-20",
+     "cm": 8,
+     "low": 0,
+     "high": 15
     },
     {
      "date": "2026-12-21",
@@ -468,7 +462,7 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 0
+     "high": 1
     },
     {
      "date": "2026-12-24",
@@ -478,53 +472,96 @@
     },
     {
      "date": "2026-12-25",
-     "cm": 6,
-     "low": 2,
-     "high": 8,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 7,
+     "low": 3,
+     "high": 11,
+     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
     },
     {
      "date": "2026-12-26",
-     "cm": 13,
-     "low": 0,
-     "high": 19,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "cm": 7,
+     "low": 1,
+     "high": 13,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-27",
-     "cm": 4,
+     "cm": 5,
      "low": 0,
-     "high": 6
+     "high": 12,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
     },
     {
      "date": "2026-12-28",
-     "cm": 5,
+     "cm": 2,
      "low": 0,
-     "high": 7,
-     "why": "ECMWF, GFS and GEM bring the storm; JMA shows little"
+     "high": 4,
+     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 4,
+     "low": 0,
+     "high": 16,
+     "why": "Day 10: same cold pattern, but low confidence"
     }
-   ],
-   "note": "Smaller amounts; 26 Dec is the day to watch."
+   ]
   }
  },
  "sources": [
   {
    "name": "Models (ECMWF, GFS, GEM, JMA, ICON)",
    "date": "2026-12-19",
-   "call": "ECMWF, GFS and GEM put 25–28 Dec down as snowy; JMA keeps it light; ICON stops at about 7 days.",
+   "call": "ECMWF and GFS give Happo about 100 cm over 10 days; JMA about 27 cm. All agree on a dry 21–24 Dec.",
    "url": null
   },
   {
-   "name": "Snow-Forecast.com (Happo-one, top)",
+   "name": "Snow-Forecast.com (Happo-One, top)",
    "date": "2026-12-19",
-   "call": "About 14 cm Saturday night to Sunday, then nothing to 24 Dec; days 7+ are behind its sign-up.",
+   "call": "Issued 8 am 19 Dec: 5 cm Saturday night, 9 cm Sunday, then dry to 24 Dec.",
    "url": "https://www.snow-forecast.com/resorts/Happo-One/6day/top"
   },
   {
-   "name": "SnowBrains",
+   "name": "Snow-Forecast.com (Tsugaike Kogen, top)",
+   "date": "2026-12-19",
+   "call": "Issued 2 pm 19 Dec: 18 cm Sunday (heaviest in the afternoon), then dry.",
+   "url": "https://www.snow-forecast.com/resorts/TsugaikeKogen/6day/top"
+  },
+  {
+   "name": "Snow-Forecast.com (Hakuba47 / Goryu / Iwatake, top)",
+   "date": "2026-12-19",
+   "call": "Hakuba47 8 cm and Iwatake 6 cm on Sunday (issued 2 am 19 Dec), then dry to 24 Dec.",
+   "url": "https://www.snow-forecast.com/resorts/Hakuba47/6day/top"
+  },
+  {
+   "name": "Snow-Forecast.com (Nozawa Onsen, top)",
+   "date": "2026-12-19",
+   "call": "Issued 8 am 19 Dec: 4 cm Saturday night and 4 cm Sunday, then dry to 24 Dec.",
+   "url": "https://www.snow-forecast.com/resorts/Nozawa-Onsen/6day/top"
+  },
+  {
+   "name": "OpenSnow Japan Daily Snow",
+   "date": "2026-12-19",
+   "call": "Long-range models show a classic winter monsoon pattern after Christmas that could hit central Honshu hard; no amounts given.",
+   "url": "https://opensnow.com/dailysnow/japan/post/45745"
+  },
+  {
+   "name": "Weathernews (Hakuba)",
+   "date": "2026-12-20",
+   "call": "Snow today (90% chance), sunny Monday, dry and mild to Christmas, then a 60% chance of precipitation each day from 25 Dec, turning colder from the 26th.",
+   "url": "https://www.weathernews.jp/onebox/tenki/nagano/20485/"
+  },
+  {
+   "name": "Mountainwatch (Grasshopper)",
    "date": "2026-12-17",
-   "call": "Central Honshu mostly dry through Christmas Day, with a better chance of widespread snow the following weekend.",
-   "url": "https://snowbrains.com/snowbrains-forecast-japans-best-powder-comes-sunday-as-hokkaido-winds-ease-and-honshu-fills-in/"
+   "call": "Said 25–50 cm for Nagano on Sunday–Monday; newer models and local forecasts no longer support that much.",
+   "url": "https://www.mountainwatch.com/Snow-news/weekly-japan-forecast-thursday-december-17th-central-honshu-to-finally-hit-the-jackpot-ahead-of-christmas/"
+  },
+  {
+   "name": "PeakVisor (Hakuba)",
+   "date": "2026-12-19",
+   "call": "About 10 cm in 48 hours at Happo-One; little in the valley.",
+   "url": "https://peakvisor.com/snow-report/town/hakuba"
   }
  ]
 }
