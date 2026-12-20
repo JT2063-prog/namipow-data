@@ -16,13 +16,16 @@
 const fs = require('fs');
 const path = require('path');
 const DIR = 'ledger';
-const PRI = ['resort', 'tenki', 'jma:', 'jma-daily', 'sf-report'];
+// Two separate yardsticks, never mixed: what fell on the SLOPES (resort reports, tenki.jp, the resort
+// depth Snow-Forecast shows) and what fell in the VILLAGE below (JMA stations, measured).
+const KIND = { slopes: ['resort', 'tenki', 'sf-report'], valley: ['jma:', 'jma-daily'] };
 const read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
 const addDay = (d, n) => new Date(Date.parse(d) + n * 864e5).toISOString().slice(0, 10);
 const bucket = l => l === 1 ? '1' : l === 2 ? '2' : l <= 5 ? '3-5' : '6-9';
 
-function measured(L, k) {
+function measured(L, k, kind) {
   const o = L && L.observed && L.observed[k]; if (!o) return null;
+  const PRI = KIND[kind || 'slopes'];
   // a 0 from a closed resort is not a measurement when another source measured snow (Cortina, 21 Dec 2026)
   const otherMax = Math.max(0, ...Object.values(o).map(v => v && v.new24 || 0));
   for (const p of PRI) {
@@ -46,14 +49,24 @@ function done(a) {
 function score() {
   const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort() : [];
   const ledger = Object.fromEntries(files.map(f => [f.slice(0, 10), read(path.join(DIR, f))]));
-  const S = {}, truthUsed = {}, mtn = {};
+  const out = { at: new Date().toISOString(), days: files.length, from: files.length ? files[0].slice(0, 10) : null, to: files.length ? files[files.length - 1].slice(0, 10) : null };
+  for (const kind of Object.keys(KIND)) out[kind] = scoreKind(ledger, kind);
+  // kept for older app builds: the slopes scores at the top level
+  Object.assign(out, { judgedAgainst: out.slopes.judgedAgainst, sources: out.slopes.sources });
+  fs.writeFileSync('accuracy.json', JSON.stringify(out, null, 1));
+  for (const kind of Object.keys(KIND)) console.log('accuracy', kind + ':', Object.entries(out[kind].sources).map(([s, v]) => `${s} n=${v.n} bias=${v.bias} ratio=${v.ratio} storms ${v.caught}/${v.storms}`).join(' | ') || 'nothing yet');
+  return out;
+}
+function scoreKind(ledger, kind) {
+  const S = {}, truthUsed = {}, mtn = {}, stormDays = new Set();
   for (const [issue, L] of Object.entries(ledger)) {
     for (const [k, srcs] of Object.entries(L.forecasts || {})) for (const [src, days] of Object.entries(srcs)) {
       if (src.startsWith('snowforecast:')) continue;   // extra Shiga/47 pages: kept in the ledger, scored via the main page
       for (const [d, f] of Object.entries(days)) {
         const lead = Math.round((Date.parse(d) - Date.parse(issue)) / 864e5);
         if (lead < 1 || lead > 9 || f == null) continue;
-        const m = measured(ledger[addDay(d, 1)], k); if (!m) continue;
+        const m = measured(ledger[addDay(d, 1)], k, kind); if (!m) continue;
+        if (m.cm >= 10) stormDays.add(k + ' ' + d);
         const s = S[src] = S[src] || blank(); add(s, f, m.cm);
         add(s.by[bucket(lead)] = s.by[bucket(lead)] || blank(), f, m.cm);
         const mm = (mtn[src] = mtn[src] || {})[k] = (mtn[src] || {})[k] || blank(); add(mm, f, m.cm);
@@ -64,11 +77,7 @@ function score() {
   const sources = {};
   for (const [src, a] of Object.entries(S)) sources[src] = Object.assign(done(a), { byLead: Object.fromEntries(Object.entries(a.by).map(([b, x]) => [b, done(x)])),
     byMountain: Object.fromEntries(Object.entries(mtn[src] || {}).map(([k, x]) => [k, done(x)])) });
-  const out = { at: new Date().toISOString(), days: files.length, from: files.length ? files[0].slice(0, 10) : null, to: files.length ? files[files.length - 1].slice(0, 10) : null,
-    judgedAgainst: truthUsed, sources };
-  fs.writeFileSync('accuracy.json', JSON.stringify(out, null, 1));
-  console.log('accuracy:', Object.entries(sources).map(([s, v]) => `${s} n=${v.n} bias=${v.bias} ratio=${v.ratio} storms ${v.caught}/${v.storms}`).join(' | '));
-  return out;
+  return { judgedAgainst: truthUsed, stormDays: stormDays.size, sources };
 }
 module.exports = { score, measured };
 if (require.main === module) score();
