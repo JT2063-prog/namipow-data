@@ -23,9 +23,11 @@ const bucket = l => l === 1 ? '1' : l === 2 ? '2' : l <= 5 ? '3-5' : '6-9';
 
 function measured(L, k) {
   const o = L && L.observed && L.observed[k]; if (!o) return null;
+  // a 0 from a closed resort is not a measurement when another source measured snow (Cortina, 21 Dec 2026)
+  const otherMax = Math.max(0, ...Object.values(o).map(v => v && v.new24 || 0));
   for (const p of PRI) {
     const hit = Object.entries(o).find(([s, v]) => (p.endsWith(':') ? s.startsWith(p) : s === p) && v && v.new24 != null);
-    if (hit) return { cm: hit[1].new24, src: hit[0].replace(/^jma:.*/, 'jma') };
+    if (hit && !(hit[1].new24 === 0 && otherMax >= 3)) return { cm: hit[1].new24, src: hit[0].replace(/^jma:.*/, 'jma') };
   }
   return null;
 }

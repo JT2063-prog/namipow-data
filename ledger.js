@@ -66,6 +66,12 @@ async function today() {
   const fc = read('forecast.json'), dp = read('depth.json'), dc = read('daily.json');
 
   // forecasts: once, at the first run after 05:00
+  // Snow-Forecast missed at the first run (site busy, blocked)? fill it in later the same morning only
+  const sfMissing = Object.keys(L.forecasts).length && !Object.values(L.forecasts).some(f => f.snowforecast) && hour < 12;
+  if (sfMissing) {
+    try { const sf = await SFC.getSnowForecast(); for (const [k, pages] of Object.entries(sf)) pages.forEach((p, i) => { (L.forecasts[k] = L.forecasts[k] || {})[i ? 'snowforecast:' + p.slug : 'snowforecast'] = Object.fromEntries(Object.entries(p.days).filter(([d]) => d >= date)); }); }
+    catch (e) { console.log('snowforecast', e.message); }
+  }
   if (!Object.keys(L.forecasts).length && hour >= 5) {
     const F = modelForecasts(fc, date);
     if (dc && dc.written && jdate(Date.parse(dc.written)) === date)
