@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-03",
+ "at": null,
+ "backfilled": true,
+ "forecasts": {},
+ "observed": {
+  "happo": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "白馬 701 m, calendar day"
+   }
+  },
+  "goryu": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "白馬 701 m, calendar day"
+   }
+  },
+  "iwatake": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "白馬 701 m, calendar day"
+   }
+  },
+  "tsugaike": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "白馬 701 m, calendar day"
+   }
+  },
+  "cortina": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 1,
+    "at": "2026-12-02",
+    "note": "小谷 553 m, calendar day"
+   }
+  },
+  "nozawa": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "野沢温泉 576 m, calendar day"
+   }
+  },
+  "shiga": {
+   "jma-daily": {
+    "new24": 0,
+    "depth": 0,
+    "at": "2026-12-02",
+    "note": "菅平 1252 m, calendar day"
+   }
+  }
+ }
+}

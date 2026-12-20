@@ -1,0 +1,135 @@
+{
+ "at": "2026-12-20T23:06:28.112Z",
+ "days": 21,
+ "from": "2026-11-30",
+ "to": "2026-12-20",
+ "judgedAgainst": {
+  "jma-daily": 471
+ },
+ "sources": {
+  "model:median": {
+   "n": 471,
+   "bias": 1.7,
+   "mae": 1.7,
+   "ratio": 0,
+   "storms": 0,
+   "caught": 0,
+   "dry": 470,
+   "falseAlarm": 54,
+   "byLead": {
+    "1": {
+     "n": 71,
+     "bias": 0.9,
+     "mae": 0.9,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 70,
+     "falseAlarm": 3
+    },
+    "2": {
+     "n": 64,
+     "bias": 2.3,
+     "mae": 2.3,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 64,
+     "falseAlarm": 7
+    },
+    "3-5": {
+     "n": 168,
+     "bias": 1.4,
+     "mae": 1.4,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 168,
+     "falseAlarm": 18
+    },
+    "6-9": {
+     "n": 168,
+     "bias": 2.1,
+     "mae": 2.1,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 168,
+     "falseAlarm": 26
+    }
+   },
+   "byMountain": {
+    "happo": {
+     "n": 117,
+     "bias": 2.8,
+     "mae": 2.8,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 117,
+     "falseAlarm": 23
+    },
+    "goryu": {
+     "n": 117,
+     "bias": 1.6,
+     "mae": 1.6,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 117,
+     "falseAlarm": 14
+    },
+    "nozawa": {
+     "n": 117,
+     "bias": 1.4,
+     "mae": 1.4,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 116,
+     "falseAlarm": 11
+    },
+    "shiga": {
+     "n": 117,
+     "bias": 0.9,
+     "mae": 0.9,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 117,
+     "falseAlarm": 6
+    },
+    "iwatake": {
+     "n": 1,
+     "bias": 3,
+     "mae": 3,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 1,
+     "falseAlarm": 0
+    },
+    "tsugaike": {
+     "n": 1,
+     "bias": 3,
+     "mae": 3,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 1,
+     "falseAlarm": 0
+    },
+    "cortina": {
+     "n": 1,
+     "bias": 3,
+     "mae": 3,
+     "ratio": 0,
+     "storms": 0,
+     "caught": 0,
+     "dry": 1,
+     "falseAlarm": 0
+    }
+   }
+  }
+ }
+}
