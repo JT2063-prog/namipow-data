@@ -1,21 +1,15 @@
 {
  "v": 1,
- "written": "2026-12-19T20:43:00Z",
- "writtenLabel": "Sun 20 Dec 05:43 JST",
- "headline": "Snow today, dry to Christmas, cold snow 25–29 Dec",
- "story": "Snow falls today across Hakuba, Nozawa and Shiga, about 8–13 cm up high, then it clears and turns mild from Monday to Christmas Eve. Christmas Day starts mild with some rain lower down, then a cold northwesterly pattern sets in from Christmas night, bringing snow most days to the 29th. ECMWF and GFS show this much more strongly than JMA and ICON, and OpenSnow and local forecasters also expect it, so our call sits above the plain model middle. It is 5–9 days out, so amounts can still change a lot.",
+ "written": "2026-12-20T20:44:19Z",
+ "writtenLabel": "Mon 21 Dec 05:44 JST",
+ "headline": "Dry to Christmas, then a big cold dump 25–26 Dec",
+ "story": "It stays dry and fairly mild from today to Christmas Eve. A low crosses on Christmas Day with rain lower down, turning to snow up high that night, then the coldest air of the season so far pours in on Saturday 26th and Snow-Forecast gives Happo 36 cm that day. Snow showers look likely on and off to the 30th, though the models disagree a lot (ECMWF about 80 cm at Happo over 10 days, JMA under 10), so our call sits above their middle and the later days are low confidence.",
  "mountains": {
   "happo": {
-   "total10": 87,
+   "total10": 78,
    "vsModels": "above the models’ middle",
-   "note": "Top-up today, dry and mild 21–24 Dec, then snow from Christmas night with the coldest, best snow 26–29 Dec.",
+   "note": "Dry and mild to Christmas Eve, rain-to-snow Christmas Day, then the big cold snow on Saturday 26th.",
    "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 11,
-     "low": 5,
-     "high": 19
-    },
     {
      "date": "2026-12-21",
      "cm": 0,
@@ -30,422 +24,64 @@
     },
     {
      "date": "2026-12-23",
-     "cm": 0,
+     "cm": 1,
      "low": 0,
-     "high": 3
+     "high": 4,
+     "why": "Snow-Forecast shows a 2 cm dusting Wednesday night"
     },
     {
      "date": "2026-12-24",
      "cm": 0,
      "low": 0,
-     "high": 2
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 23,
-     "low": 7,
-     "high": 33,
-     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 14,
-     "low": 0,
-     "high": 23,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 15,
-     "low": 1,
-     "high": 28,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 11,
-     "low": 0,
-     "high": 21,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-29",
-     "cm": 13,
-     "low": 2,
-     "high": 23,
-     "why": "Day 10: same cold pattern, but low confidence"
-    }
-   ]
-  },
-  "goryu": {
-   "total10": 64,
-   "vsModels": "above the models’ middle",
-   "note": "Same pattern as Happo but the models are drier here; 27 Dec looks the best day.",
-   "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 12,
-     "low": 6,
-     "high": 21
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 3
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 13,
-     "low": 6,
-     "high": 31,
-     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 6,
-     "low": 0,
-     "high": 11,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 16,
-     "low": 0,
-     "high": 29,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 8,
-     "low": 0,
-     "high": 13,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-29",
-     "cm": 9,
-     "low": 1,
-     "high": 15,
-     "why": "Day 10: same cold pattern, but low confidence"
-    }
-   ]
-  },
-  "iwatake": {
-   "total10": 71,
-   "vsModels": "above the models’ middle",
-   "note": "Lower mountain (1,289 m): Christmas Day may start wet, but 26–29 Dec turn cold enough for good snow.",
-   "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 10,
-     "low": 4,
-     "high": 19
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
-     "high": 2
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 8,
-     "low": 2,
-     "high": 27
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 14,
-     "low": 2,
-     "high": 23,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 15,
-     "low": 1,
-     "high": 28,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 11,
-     "low": 0,
-     "high": 21,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-29",
-     "cm": 13,
-     "low": 1,
-     "high": 23,
-     "why": "Day 10: same cold pattern, but low confidence"
-    }
-   ]
-  },
-  "tsugaike": {
-   "total10": 105,
-   "vsModels": "above the models’ middle",
-   "note": "Snowiest of Hakuba: about 13 cm today, then four snow days in a row from 25 Dec, biggest on the 27th.",
-   "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 13,
-     "low": 4,
-     "high": 18,
-     "why": "Snow-Forecast has 18 cm for Sunday; models 4–17"
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 3
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
-     "high": 2
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 23,
-     "low": 9,
-     "high": 33,
-     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 17,
-     "low": 3,
-     "high": 23,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 29,
-     "low": 1,
-     "high": 39,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 11,
-     "low": 1,
-     "high": 21,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-29",
-     "cm": 12,
-     "low": 3,
-     "high": 23,
-     "why": "Day 10: same cold pattern, but low confidence"
-    }
-   ]
-  },
-  "cortina": {
-   "total10": 97,
-   "vsModels": "above the models’ middle",
-   "note": "Needs this storm to open fully; 25–27 Dec could bring about 60 cm in three days.",
-   "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 10,
-     "low": 4,
-     "high": 19
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 0,
-     "low": 0,
-     "high": 2
+     "high": 6
     },
     {
      "date": "2026-12-25",
      "cm": 18,
-     "low": 8,
-     "high": 28
+     "low": 6,
+     "high": 29
     },
     {
      "date": "2026-12-26",
-     "cm": 17,
-     "low": 3,
-     "high": 23,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "cm": 25,
+     "low": 8,
+     "high": 38,
+     "why": "Snow-Forecast has 36 cm (12/18/6) as the cold air arrives; models split"
     },
     {
      "date": "2026-12-27",
-     "cm": 29,
+     "cm": 7,
      "low": 1,
-     "high": 39,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "high": 20,
+     "why": "Japan Weather Association keeps snow going in Hakuba on Sunday; most models dry"
     },
     {
      "date": "2026-12-28",
-     "cm": 11,
-     "low": 1,
-     "high": 21,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "cm": 14,
+     "low": 2,
+     "high": 22
     },
     {
      "date": "2026-12-29",
-     "cm": 12,
-     "low": 3,
-     "high": 23,
-     "why": "Day 10: same cold pattern, but low confidence"
-    }
-   ]
-  },
-  "nozawa": {
-   "total10": 46,
-   "vsModels": "above the models’ middle",
-   "note": "A few cm today, then Christmas night may start as rain; 26 Dec is the main snow day.",
-   "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 8,
-     "low": 2,
-     "high": 14
-    },
-    {
-     "date": "2026-12-21",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-22",
-     "cm": 0,
-     "low": 0,
-     "high": 0
-    },
-    {
-     "date": "2026-12-23",
-     "cm": 0,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-24",
-     "cm": 1,
-     "low": 0,
-     "high": 1
-    },
-    {
-     "date": "2026-12-25",
-     "cm": 3,
-     "low": 0,
-     "high": 13
-    },
-    {
-     "date": "2026-12-26",
-     "cm": 15,
-     "low": 3,
-     "high": 28,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-27",
-     "cm": 10,
+     "cm": 6,
      "low": 0,
      "high": 18,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "why": "Japan Weather Association shows another snowy day in Hakuba; most models dry"
     },
     {
-     "date": "2026-12-28",
-     "cm": 2,
-     "low": 0,
-     "high": 4,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
-    },
-    {
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "cm": 7,
      "low": 0,
-     "high": 26,
-     "why": "Day 10: same cold pattern, but low confidence"
+     "high": 25,
+     "why": "Day 10: cold pattern continues, low confidence"
     }
    ]
   },
-  "shiga": {
-   "total10": 33,
+  "goryu": {
+   "total10": 56,
    "vsModels": "above the models’ middle",
-   "note": "Smaller amounts on the east side; light snow most days 25–27 Dec.",
+   "note": "Same storm as Happo; Goryu's models are drier, but Saturday should be a good snow day here too.",
    "days": [
-    {
-     "date": "2026-12-20",
-     "cm": 8,
-     "low": 0,
-     "high": 15
-    },
     {
      "date": "2026-12-21",
      "cm": 0,
@@ -462,7 +98,7 @@
      "date": "2026-12-23",
      "cm": 0,
      "low": 0,
-     "high": 1
+     "high": 2
     },
     {
      "date": "2026-12-24",
@@ -472,38 +108,397 @@
     },
     {
      "date": "2026-12-25",
-     "cm": 7,
-     "low": 3,
-     "high": 11,
-     "why": "Snow turns heavy Christmas night up high; mixed with rain lower down early"
+     "cm": 14,
+     "low": 2,
+     "high": 24,
+     "why": "Snow-Forecast (Hakuba 47, issued 20 Dec) had 24 cm by Christmas night; models split"
     },
     {
      "date": "2026-12-26",
-     "cm": 7,
-     "low": 1,
-     "high": 13,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "cm": 18,
+     "low": 3,
+     "high": 30,
+     "why": "Same cold blast that gives neighbouring Happo 36 cm on Snow-Forecast; most models look too dry here"
     },
     {
      "date": "2026-12-27",
      "cm": 5,
      "low": 0,
-     "high": 12,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "high": 15,
+     "why": "Japan Weather Association keeps snow going in Hakuba on Sunday; most models dry"
     },
     {
      "date": "2026-12-28",
-     "cm": 2,
+     "cm": 11,
      "low": 0,
-     "high": 4,
-     "why": "Cold northwesterly snow (light, fluffy at -8 to -14°C) that models undercount; OpenSnow and local forecasters expect snow after Christmas"
+     "high": 18
     },
     {
      "date": "2026-12-29",
      "cm": 4,
      "low": 0,
+     "high": 12,
+     "why": "Japan Weather Association shows another snowy day in Hakuba; most models dry"
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 4,
+     "low": 0,
+     "high": 20,
+     "why": "Day 10: cold pattern continues, low confidence"
+    }
+   ]
+  },
+  "iwatake": {
+   "total10": 56,
+   "vsModels": "above the models’ middle",
+   "note": "Lowest mountain (1,289 m): Christmas Day starts wet, Saturday 26th turns cold with the best snow.",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 9,
+     "low": 0,
+     "high": 20,
+     "why": "Snow-Forecast has 13 cm, but rain likely first at this height"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 22,
+     "low": 6,
+     "high": 32,
+     "why": "Snow-Forecast has 29 cm as it turns cold"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 4,
+     "low": 0,
+     "high": 12,
+     "why": "Japan Weather Association keeps snow going in Hakuba on Sunday; most models dry"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 14,
+     "low": 0,
+     "high": 22
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 4,
+     "low": 0,
+     "high": 12,
+     "why": "Japan Weather Association shows another snowy day in Hakuba; most models dry"
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 3,
+     "low": 0,
+     "high": 20
+    }
+   ]
+  },
+  "tsugaike": {
+   "total10": 79,
+   "vsModels": "above the models’ middle",
+   "note": "Snowiest of Hakuba again: about 20 cm on Christmas night and more on Saturday 26th.",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 3
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 8
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 20,
+     "low": 10,
+     "high": 28
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 24,
+     "low": 11,
+     "high": 36,
+     "why": "Heaviest snow Saturday daytime on nearby Snow-Forecast pages as cold air arrives"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 7,
+     "low": 1,
+     "high": 20,
+     "why": "Japan Weather Association keeps snow going in Hakuba on Sunday; most models dry"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 14,
+     "low": 2,
+     "high": 22
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 6,
+     "low": 0,
+     "high": 18,
+     "why": "Japan Weather Association shows another snowy day in Hakuba; most models dry"
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 8,
+     "low": 0,
+     "high": 25,
+     "why": "Day 10: cold pattern continues, low confidence"
+    }
+   ]
+  },
+  "cortina": {
+   "total10": 72,
+   "vsModels": "above the models’ middle",
+   "note": "Christmas night and Saturday 26th could bring about 40 cm, enough to help it open more terrain.",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 1,
+     "low": 0,
+     "high": 3,
+     "why": "Snow-Forecast shows 2 cm Wednesday night"
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 17,
+     "low": 3,
+     "high": 29,
+     "why": "Snow-Forecast has 19 cm; may start as rain lower down"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 25,
+     "low": 11,
+     "high": 36,
+     "why": "Cold blast; nearby Snow-Forecast pages show 30+ cm on Saturday"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 6,
+     "low": 0,
+     "high": 18,
+     "why": "Japan Weather Association keeps snow going in Hakuba on Sunday; most models dry"
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 14,
+     "low": 2,
+     "high": 22
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 5,
+     "low": 0,
+     "high": 15,
+     "why": "Japan Weather Association shows another snowy day in Hakuba; most models dry"
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 4,
+     "low": 0,
+     "high": 20,
+     "why": "Day 10: cold pattern continues, low confidence"
+    }
+   ]
+  },
+  "nozawa": {
+   "total10": 41,
+   "vsModels": "above the models’ middle",
+   "note": "Christmas Day may be wet low down; snow arrives Christmas night and Saturday 26th is the main day.",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 1,
+     "low": 0,
+     "high": 2,
+     "why": "Snow-Forecast shows 2 cm on Thursday"
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 8,
+     "low": 0,
      "high": 16,
-     "why": "Day 10: same cold pattern, but low confidence"
+     "why": "Snow-Forecast has 16 cm Christmas night; models give rain or little snow"
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 20,
+     "low": 7,
+     "high": 36,
+     "why": "Main cold-air day; Snow-Forecast's Shiga pages show 14–20 cm Saturday"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 2,
+     "low": 0,
+     "high": 6
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 5,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 4,
+     "low": 0,
+     "high": 9
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 1,
+     "low": 0,
+     "high": 4
+    }
+   ]
+  },
+  "shiga": {
+   "total10": 27,
+   "vsModels": "above the models’ middle",
+   "note": "Smaller amounts on the east side; Saturday 26th is the one real snow day.",
+   "days": [
+    {
+     "date": "2026-12-21",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-22",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-23",
+     "cm": 0,
+     "low": 0,
+     "high": 0
+    },
+    {
+     "date": "2026-12-24",
+     "cm": 0,
+     "low": 0,
+     "high": 2
+    },
+    {
+     "date": "2026-12-25",
+     "cm": 4,
+     "low": 1,
+     "high": 9
+    },
+    {
+     "date": "2026-12-26",
+     "cm": 16,
+     "low": 5,
+     "high": 22,
+     "why": "Snow-Forecast has 14 cm (Yokoteyama) to 20 cm (Giant) on Saturday"
+    },
+    {
+     "date": "2026-12-27",
+     "cm": 1,
+     "low": 0,
+     "high": 3
+    },
+    {
+     "date": "2026-12-28",
+     "cm": 2,
+     "low": 0,
+     "high": 5
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 2,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 2,
+     "low": 0,
+     "high": 9
     }
    ]
   }
@@ -511,57 +506,75 @@
  "sources": [
   {
    "name": "Models (ECMWF, GFS, GEM, JMA, ICON)",
-   "date": "2026-12-19",
-   "call": "ECMWF and GFS give Happo about 100 cm over 10 days; JMA about 27 cm. All agree on a dry 21–24 Dec.",
+   "date": "2026-12-20",
+   "call": "Happo 10-day totals range from 9 cm (JMA) to 81 cm (ECMWF); all agree it is dry 21–24 Dec.",
    "url": null
   },
   {
    "name": "Snow-Forecast.com (Happo-One, top)",
-   "date": "2026-12-19",
-   "call": "Issued 8 am 19 Dec: 5 cm Saturday night, 9 cm Sunday, then dry to 24 Dec.",
-   "url": "https://www.snow-forecast.com/resorts/Happo-One/6day/top"
+   "date": "2026-12-21",
+   "call": "Issued 2 am 21 Dec: 2 cm Wed night, 6 cm PM and 10 cm night on the 25th, then 12/18/6 cm on the 26th (54 cm in 6 days).",
+   "url": "https://se.snow-forecast.com/resorts/Happo-One/6day/top"
   },
   {
-   "name": "Snow-Forecast.com (Tsugaike Kogen, top)",
-   "date": "2026-12-19",
-   "call": "Issued 2 pm 19 Dec: 18 cm Sunday (heaviest in the afternoon), then dry.",
-   "url": "https://www.snow-forecast.com/resorts/TsugaikeKogen/6day/top"
+   "name": "Snow-Forecast.com (Hakuba Iwatake, top)",
+   "date": "2026-12-21",
+   "call": "Issued 2 am 21 Dec: 13 cm on the 25th (mostly at night) and 29 cm on the 26th.",
+   "url": "https://se.snow-forecast.com/resorts/HakubaIwatake/6day/top"
   },
   {
-   "name": "Snow-Forecast.com (Hakuba47 / Goryu / Iwatake, top)",
-   "date": "2026-12-19",
-   "call": "Hakuba47 8 cm and Iwatake 6 cm on Sunday (issued 2 am 19 Dec), then dry to 24 Dec.",
+   "name": "Snow-Forecast.com (Hakuba 47, top)",
+   "date": "2026-12-20",
+   "call": "Issued 2 am 20 Dec: dry 21–24 Dec apart from 2 cm Wed night, then 2 cm PM and 22 cm night on the 25th.",
    "url": "https://www.snow-forecast.com/resorts/Hakuba47/6day/top"
   },
   {
+   "name": "Snow-Forecast.com (Tsugaike Kogen, top)",
+   "date": "2026-12-20",
+   "call": "Issued 2 pm 20 Dec: dry to the 24th, then 4 cm PM and 17 cm night on the 25th (page ends there).",
+   "url": "https://www.snow-forecast.com/resorts/TsugaikeKogen/6day/top"
+  },
+  {
+   "name": "Snow-Forecast.com (Hakuba Cortina, top)",
+   "date": "2026-12-20",
+   "call": "Issued 8 pm 20 Dec: about 3 cm on 23–24 Dec, then 4 cm PM and 15 cm night on the 25th.",
+   "url": "https://www.snow-forecast.com/resorts/HakubaCortinaKokusai/6day/top"
+  },
+  {
    "name": "Snow-Forecast.com (Nozawa Onsen, top)",
-   "date": "2026-12-19",
-   "call": "Issued 8 am 19 Dec: 4 cm Saturday night and 4 cm Sunday, then dry to 24 Dec.",
+   "date": "2026-12-20",
+   "call": "Issued 2 pm 20 Dec: 2 cm on the 24th, then 1 cm PM and 15 cm night on the 25th.",
    "url": "https://www.snow-forecast.com/resorts/Nozawa-Onsen/6day/top"
+  },
+  {
+   "name": "Snow-Forecast.com (Shiga Kogen Yokoteyama and Giant, top)",
+   "date": "2026-12-21",
+   "call": "Issued 2 am 21 Dec: 3–4 cm on the 25th, then 14 cm (Yokoteyama) and 20 cm (Giant) on the 26th.",
+   "url": "https://www.snow-forecast.com/resorts/Yokoteyama/6day/top"
+  },
+  {
+   "name": "tenki.jp (Hakuba village 2-week)",
+   "date": "2026-12-20",
+   "call": "Issued 04:00 20 Dec: rain (17 mm) on the 25th in the village, then snow most days 26–30 Dec, heaviest 27th and 29th.",
+   "url": "https://tenki.jp/forecast/3/23/4810/20485/10days.html"
+  },
+  {
+   "name": "tenki.jp forecaster (Domoto)",
+   "date": "2026-12-20",
+   "call": "Rain over a wide area on Christmas Day, then a strong winter pattern from the 26th with snow on the Sea of Japan side; no amounts.",
+   "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/20/41702.html"
+  },
+  {
+   "name": "Weathernews",
+   "date": "2026-12-20",
+   "call": "A deepening low passes 25–26 Dec, then the coldest air of the season so far (−6°C at 1,500 m reaching western Japan) with heavy snow possible on the Sea of Japan side.",
+   "url": "https://weathernews.jp/news/202612/200211/"
   },
   {
    "name": "OpenSnow Japan Daily Snow",
    "date": "2026-12-19",
-   "call": "Long-range models show a classic winter monsoon pattern after Christmas that could hit central Honshu hard; no amounts given.",
+   "call": "After Christmas a classic winter monsoon pattern could hit central Honshu hard; no amounts given.",
    "url": "https://opensnow.com/dailysnow/japan/post/45745"
-  },
-  {
-   "name": "Weathernews (Hakuba)",
-   "date": "2026-12-20",
-   "call": "Snow today (90% chance), sunny Monday, dry and mild to Christmas, then a 60% chance of precipitation each day from 25 Dec, turning colder from the 26th.",
-   "url": "https://www.weathernews.jp/onebox/tenki/nagano/20485/"
-  },
-  {
-   "name": "Mountainwatch (Grasshopper)",
-   "date": "2026-12-17",
-   "call": "Said 25–50 cm for Nagano on Sunday–Monday; newer models and local forecasts no longer support that much.",
-   "url": "https://www.mountainwatch.com/Snow-news/weekly-japan-forecast-thursday-december-17th-central-honshu-to-finally-hit-the-jackpot-ahead-of-christmas/"
-  },
-  {
-   "name": "PeakVisor (Hakuba)",
-   "date": "2026-12-19",
-   "call": "About 10 cm in 48 hours at Happo-One; little in the valley.",
-   "url": "https://peakvisor.com/snow-report/town/hakuba"
   }
  ]
 }
