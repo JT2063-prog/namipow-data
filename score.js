@@ -53,7 +53,9 @@ function score() {
   for (const kind of Object.keys(KIND)) out[kind] = scoreKind(ledger, kind);
   // kept for older app builds: the slopes scores at the top level
   Object.assign(out, { judgedAgainst: out.slopes.judgedAgainst, sources: out.slopes.sources });
+  out.written = scoreWritten(ledger);
   fs.writeFileSync('accuracy.json', JSON.stringify(out, null, 1));
+  console.log('written:', out.written.items.map(w => `${w.source} ${w.from}–${w.to} ${w.lo}-${w.hi}: ${w.verdict}`).join(' | ') || 'none');
   for (const kind of Object.keys(KIND)) console.log('accuracy', kind + ':', Object.entries(out[kind].sources).map(([s, v]) => `${s} n=${v.n} bias=${v.bias} ratio=${v.ratio} storms ${v.caught}/${v.storms}`).join(' | ') || 'nothing yet');
   return out;
 }
@@ -79,5 +81,25 @@ function scoreKind(ledger, kind) {
     byMountain: Object.fromEntries(Object.entries(mtn[src] || {}).map(([k, x]) => [k, done(x)])) });
   return { judgedAgainst: truthUsed, stormDays: stormDays.size, sources };
 }
-module.exports = { score, measured };
+// Written forecasts (ledger/written.json): a range of snow for a region over a few days, e.g.
+// Mountainwatch "25–50 cm across Nagano, Sun–Mon". Once every day of the period has been measured on the
+// slopes, each mountain's total is compared with the range; the verdict uses the middle mountain.
+function scoreWritten(ledger) {
+  const list = read(path.join(DIR, 'written.json')) || [], items = [], bySource = {};
+  for (const w of list) {
+    const days = []; for (let d = w.from; d <= w.to; d = addDay(d, 1)) days.push(d);
+    const tot = {};
+    for (const k of w.mountains || []) {
+      const v = days.map(d => measured(ledger[addDay(d, 1)], k, 'slopes'));
+      if (v.every(Boolean)) tot[k] = v.reduce((a, x) => a + x.cm, 0);
+    }
+    const vals = Object.values(tot).sort((a, b) => a - b);
+    const mid = vals.length ? vals[Math.floor(vals.length / 2)] : null;
+    const verdict = mid == null ? 'waiting' : mid < w.lo ? 'over (less fell)' : mid > w.hi ? 'under (more fell)' : 'within range';
+    items.push(Object.assign({}, w, { measured: tot, middle: mid, verdict }));
+    if (mid != null) { const b = bySource[w.source] = bySource[w.source] || { n: 0, within: 0, under: 0, over: 0 }; b.n++; b[verdict.split(' ')[0]]++; }
+  }
+  return { items, bySource };
+}
+module.exports = { score, measured, scoreWritten };
 if (require.main === module) score();

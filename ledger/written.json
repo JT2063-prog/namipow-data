@@ -1,0 +1,14 @@
+[
+ {
+  "source": "Mountainwatch (Grasshopper)",
+  "url": "https://www.mountainwatch.com/Snow-news/weekly-japan-forecast-thursday-december-17th-central-honshu-to-finally-hit-the-jackpot-ahead-of-christmas/",
+  "issued": "2026-12-17",
+  "from": "2026-12-20",
+  "to": "2026-12-21",
+  "region": "Central Honshu (Nagano)",
+  "mountains": ["happo", "goryu", "iwatake", "tsugaike", "cortina", "nozawa", "shiga"],
+  "lo": 25,
+  "hi": 50,
+  "said": "25–50 cm or more across Nagano and neighbouring prefectures, Sunday into Monday"
+ }
+]
