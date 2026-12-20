@@ -58,7 +58,13 @@ async function main() {
     const top = r.filter(x => x.cm != null).sort((a, b) => (b.elev || 0) - (a.elev || 0))[0];
     if (top) { history[k] = history[k] || {}; history[k][today] = top.cm; }
   }
-  fs.writeFileSync('depth.json', JSON.stringify({ at: now, today, model, official, history }));
+  // Measured snow: tenki.jp's daily resort reports and JMA's hourly village stations. A failed or empty
+  // fetch keeps the previous copy, so the app always has the last good reading (with its own date/time).
+  const OBS = require('./lib/obs');
+  let tenki = prevD && prevD.tenki || {}, amedas = prevD && prevD.amedas || {};
+  try { const t = await OBS.getTenki(); if (Object.values(t).some(a => a.length)) tenki = t; } catch (e) { console.log('tenki', e.message); }
+  try { const a = await OBS.getAmedas(); if (Object.keys(a).length) amedas = a; } catch (e) { console.log('amedas', e.message); }
+  fs.writeFileSync('depth.json', JSON.stringify({ at: now, today, model, official, history, tenki, amedas }));
   console.log('forecast', resorts.map(r => r.key + ':' + r.source).join(' '), '| depth ok');
 }
 main().catch(e => { console.error(e); process.exit(1); });
