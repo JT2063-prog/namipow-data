@@ -59,6 +59,14 @@ function resortObs(rows, today, hist) {
   return { new24: fresh, depth: top ? top.cm : null, at: top && top.updated || null };
 }
 
+// Snow-Forecast: its forecast for each page, and the resort depth its page shows (as a measurement)
+function addSF(L, F, sf, date) {
+  for (const [k, pages] of Object.entries(sf || {})) {
+    pages.forEach((p, i) => { (F[k] = F[k] || {})[i ? 'snowforecast:' + p.slug : 'snowforecast'] = Object.fromEntries(Object.entries(p.days).filter(([d]) => d >= date)); });
+    const rep = pages[0] && pages[0].report;
+    if (rep && rep.last) ((L.observed[k] = L.observed[k] || {})['sf-report'] = { new24: rep.last >= new Date(Date.parse(date) - 864e5).toISOString().slice(0, 10) ? rep.fresh : 0, depth: rep.top, at: pages[0].issued, note: 'resort depth via Snow-Forecast, last snow ' + rep.last });
+  }
+}
 async function today() {
   const now = Date.now(), date = jdate(now), hour = Number(jst(now).slice(11, 13));
   const file = path.join(DIR, date + '.json');
@@ -69,20 +77,13 @@ async function today() {
   // Snow-Forecast missed at the first run (site busy, blocked)? fill it in later the same morning only
   const sfMissing = Object.keys(L.forecasts).length && !Object.values(L.forecasts).some(f => f.snowforecast) && hour < 12;
   if (sfMissing) {
-    try { const sf = await SFC.getSnowForecast(); for (const [k, pages] of Object.entries(sf)) pages.forEach((p, i) => { (L.forecasts[k] = L.forecasts[k] || {})[i ? 'snowforecast:' + p.slug : 'snowforecast'] = Object.fromEntries(Object.entries(p.days).filter(([d]) => d >= date)); }); }
-    catch (e) { console.log('snowforecast', e.message); }
+    try { addSF(L, L.forecasts, await SFC.getSnowForecast(), date); } catch (e) { console.log('snowforecast', e.message); }
   }
   if (!Object.keys(L.forecasts).length && hour >= 5) {
     const F = modelForecasts(fc, date);
     if (dc && dc.written && jdate(Date.parse(dc.written)) === date)
       for (const [k, m] of Object.entries(dc.mountains || {})) (F[k] = F[k] || {}).namipow = Object.fromEntries((m.days || []).map(d => [d.date, d.cm]));
-    let sf = {};
-    try { sf = await SFC.getSnowForecast(); } catch (e) { console.log('snowforecast', e.message); }
-    for (const [k, pages] of Object.entries(sf)) {
-      pages.forEach((p, i) => { (F[k] = F[k] || {})[i ? 'snowforecast:' + p.slug : 'snowforecast'] = Object.fromEntries(Object.entries(p.days).filter(([d]) => d >= date)); });
-      const rep = pages[0] && pages[0].report;
-      if (rep && rep.last) ((L.observed[k] = L.observed[k] || {})['sf-report'] = { new24: rep.last >= new Date(Date.parse(date) - 864e5).toISOString().slice(0, 10) ? rep.fresh : 0, depth: rep.top, at: pages[0].issued, note: 'resort depth via Snow-Forecast, last snow ' + rep.last });
-    }
+    try { addSF(L, F, await SFC.getSnowForecast(), date); } catch (e) { console.log('snowforecast', e.message); }
     L.forecasts = F;
     L.forecastsAt = new Date(now).toISOString();
     console.log('ledger: forecasts', Object.entries(F).map(([k, s]) => k + ':' + Object.keys(s).length).join(' '));
