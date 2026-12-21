@@ -1,6 +1,7 @@
 // NamiPow data snapshot. Runs on GitHub Actions every 3 hours (GitHub's IPs, so it doesn't share the
 // app server's Open-Meteo limit) and writes public weather data the app falls back to:
-//   forecast.json  five-model snow forecast per mountain (MET Norway for any that fail)
+//   forecast.json  five-model snow forecast per mountain (if Open-Meteo refuses: the last five-model run
+//                  if under a day old, marked stale + keptFrom; otherwise MET Norway)
 //   depth.json     model snow depth (top/base, 45 days back + 10 ahead) and official resort readings
 'use strict';
 const fs = require('fs');
@@ -21,9 +22,13 @@ async function main() {
   const resorts = []; let usedMet = false;
   for (const [key, name] of RESORTS) {
     const p = FC.POINTS[key];
-    try { resorts.push(Object.assign({ key, name, sf: p.sf, source: 'open-meteo' }, FC.summarise(await getJson(FC.url(p)), p.elev, today))); }
+    try { resorts.push(Object.assign({ key, name, sf: p.sf, source: 'open-meteo', fetchedAt: now }, FC.summarise(await getJson(FC.url(p)), p.elev, today))); }
     catch (e) {
       console.log('open-meteo', key, e.message);
+      // Open-Meteo refused (its free daily limit is per IP, and GitHub's runners share IPs with other jobs):
+      // keep the last five-model run if it is under a day old, rather than dropping to the one backup model.
+      const kept = keepFiveModel(prevF, key, today, now);
+      if (kept) { resorts.push(kept); console.log('kept five-model run', key, 'from', kept.keptFrom); await sleep(1500); continue; }
       try { resorts.push(Object.assign({ key, name, sf: p.sf, source: 'met' }, FC.summarise(await MET.fetchMet(p), p.elev, today, [MET.ID]))); usedMet = true; }
       catch (e2) { console.log('met', key, e2.message); const o = prevF && prevF.resorts.find(r => r.key === key); if (o) resorts.push(Object.assign({}, o, { stale: true })); }
     }
@@ -31,7 +36,7 @@ async function main() {
   }
   const models = FC.MODELS.map(([id, name, note]) => ({ id, name, note }));
   if (usedMet) models.push({ id: MET.ID, name: 'MET Norway', note: 'Backup forecast · one model' });
-  if (resorts.length && !resorts.every(r => r.stale)) fs.writeFileSync('forecast.json', JSON.stringify({ at: now, models, resorts }));
+  if (resorts.length && !resorts.every(r => r.stale && !r.keptFrom)) fs.writeFileSync('forecast.json', JSON.stringify({ at: now, models, resorts }));
 
   const model = {};
   for (const [k, s] of Object.entries(SPOTS)) {
@@ -65,6 +70,23 @@ async function main() {
   try { const t = await OBS.getTenki(); if (Object.values(t).some(a => a.length)) tenki = t; } catch (e) { console.log('tenki', e.message); }
   try { const a = await OBS.getAmedas(); if (Object.keys(a).length) amedas = a; } catch (e) { console.log('amedas', e.message); }
   fs.writeFileSync('depth.json', JSON.stringify({ at: now, today, model, official, history, tenki, amedas }));
-  console.log('forecast', resorts.map(r => r.key + ':' + r.source).join(' '), '| depth ok');
+  console.log('forecast', resorts.map(r => r.key + ':' + r.source + (r.keptFrom ? '(kept ' + r.keptFrom + ')' : '')).join(' '), '| depth ok');
+}
+// The previous five-model forecast for one mountain, trimmed to today onwards, if it is under 24 hours old.
+// Marked stale (so the app server skips it and uses its own backup) with keptFrom = when it was fetched.
+function keepFiveModel(prevF, key, today, now) {
+  const o = prevF && prevF.resorts && prevF.resorts.find(r => r.key === key);
+  if (!o || o.source !== 'open-meteo') return null;
+  const from = o.fetchedAt || o.keptFrom || prevF.at;
+  if (!from || Date.parse(now) - Date.parse(from) > 24 * 3600e3) return null;
+  const days = (o.days || []).filter(d => d.date >= today);
+  if (!days.length) return null;
+  const totals = {};
+  for (const d of days) for (const [m, v] of Object.entries(d.models || {})) if (v != null) totals[m] = (totals[m] || 0) + v;
+  for (const m of Object.keys(totals)) totals[m] = Math.round(totals[m]);
+  const t = Object.values(totals).sort((a, b) => a - b);
+  const copy = Object.assign({}, o, { days, totals, typical: t.length ? t[Math.floor(t.length / 2)] : 0, low: t.length ? t[0] : 0, high: t.length ? t[t.length - 1] : 0, stale: true, keptFrom: from });
+  delete copy.fetchedAt;
+  return copy;
 }
 main().catch(e => { console.error(e); process.exit(1); });
