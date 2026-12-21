@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "at": "2026-12-21T01:33:54.251Z",
+ "at": "2026-12-21T05:30:20.039Z",
  "forecasts": {
   "happo": {
    "model:median": {
@@ -682,15 +682,15 @@
  "observed": {
   "happo": {
    "tenki": {
-    "new24": 19,
+    "new24": 17,
     "depth": 70,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Happo-one"
    },
    "jma:Hakuba village": {
     "new24": 19,
-    "depth": 12,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 3,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "701 m"
    },
    "resort": {
@@ -706,67 +706,67 @@
     "at": "2026/12/21 06:49"
    },
    "tenki": {
-    "new24": 19,
+    "new24": 17,
     "depth": 65,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Goryu"
    },
    "jma:Hakuba village": {
     "new24": 19,
-    "depth": 12,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 3,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "701 m"
    }
   },
   "iwatake": {
    "tenki": {
-    "new24": 18,
+    "new24": 16,
     "depth": null,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Iwatake"
    },
    "jma:Hakuba village": {
     "new24": 19,
-    "depth": 12,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 3,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "701 m"
    }
   },
   "tsugaike": {
    "tenki": {
-    "new24": 18,
+    "new24": 16,
     "depth": 98,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Tsugaike"
    },
    "jma:Otari village": {
     "new24": 12,
-    "depth": 7,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 1,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "553 m"
    },
    "jma:Hakuba village": {
     "new24": 19,
-    "depth": 12,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 3,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "701 m"
    },
    "resort": {
     "new24": 0,
-    "depth": 97,
-    "at": "2026/12/21 10:08"
+    "depth": 120,
+    "at": "2026/12/21 14:08"
    }
   },
   "cortina": {
    "resort": {
     "new24": 0,
     "depth": 0,
-    "at": "2026/12/21 10:09"
+    "at": "2026/12/21 14:09"
    },
    "jma:Otari village": {
     "new24": 12,
-    "depth": 7,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 1,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "553 m"
    }
   },
@@ -774,38 +774,38 @@
    "resort": {
     "new24": 15,
     "depth": 30,
-    "at": "12/21 07:49"
+    "at": "12/21 12:20"
    },
    "tenki": {
-    "new24": 12,
+    "new24": 10,
     "depth": null,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Nozawa Onsen"
    },
    "jma:Nozawa Onsen village": {
     "new24": 8,
-    "depth": 4,
-    "at": "2026-12-21T10:00:00+09:00",
+    "depth": 0,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "576 m"
    }
   },
   "shiga": {
    "tenki": {
-    "new24": 21,
+    "new24": 16,
     "depth": 40,
     "at": "2026-12-21T00:00:00+09:00",
     "note": "Yakebitai, Yokoteyama, Okushiga, Ichinose"
    },
    "jma:Kusatsu": {
-    "new24": 28,
-    "depth": 23,
-    "at": "2026-12-21T10:00:00+09:00",
+    "new24": 19,
+    "depth": 20,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "1224 m"
    },
    "jma:Sugadaira": {
-    "new24": 32,
-    "depth": 29,
-    "at": "2026-12-21T10:00:00+09:00",
+    "new24": 21,
+    "depth": 27,
+    "at": "2026-12-21T14:00:00+09:00",
     "note": "1252 m"
    }
   }
