@@ -1,63 +1,63 @@
 {
- "at": "2026-12-21T22:36:43.065Z",
+ "at": "2026-12-22T03:30:51.292Z",
  "days": 23,
  "from": "2026-11-30",
  "to": "2026-12-22",
  "slopes": {
   "judgedAgainst": {
-   "resort": 42,
-   "tenki": 43
+   "resort": 60,
+   "tenki": 25
   },
   "stormDays": 6,
   "sources": {
    "model:median": {
     "n": 85,
-    "bias": -3.4,
-    "mae": 5.8,
-    "ratio": 1.6,
+    "bias": -2.9,
+    "mae": 5.4,
+    "ratio": 1.5,
     "storms": 40,
     "caught": 21,
-    "dry": 36,
+    "dry": 45,
     "falseAlarm": 2,
     "byLead": {
      "1": {
       "n": 13,
-      "bias": -4.9,
-      "mae": 4.9,
-      "ratio": 2.5,
+      "bias": -4.5,
+      "mae": 4.5,
+      "ratio": 2.3,
       "storms": 6,
       "caught": 3,
-      "dry": 6,
+      "dry": 7,
       "falseAlarm": 0
      },
      "2": {
       "n": 13,
-      "bias": -5.8,
-      "mae": 5.8,
-      "ratio": 3.3,
+      "bias": -5.4,
+      "mae": 5.4,
+      "ratio": 3.1,
       "storms": 6,
       "caught": 1,
-      "dry": 6,
+      "dry": 7,
       "falseAlarm": 0
      },
      "6-9": {
       "n": 32,
-      "bias": -3.9,
-      "mae": 6.3,
-      "ratio": 1.7,
+      "bias": -3.2,
+      "mae": 6,
+      "ratio": 1.6,
       "storms": 16,
       "caught": 9,
-      "dry": 12,
+      "dry": 16,
       "falseAlarm": 2
      },
      "3-5": {
       "n": 27,
-      "bias": -1,
-      "mae": 5.5,
+      "bias": -0.5,
+      "mae": 5,
       "ratio": 1.1,
       "storms": 12,
       "caught": 8,
-      "dry": 12,
+      "dry": 15,
       "falseAlarm": 0
      }
     },
@@ -74,12 +74,12 @@
      },
      "goryu": {
       "n": 18,
-      "bias": -10.6,
-      "mae": 10.6,
-      "ratio": 2.5,
+      "bias": -8.1,
+      "mae": 8.8,
+      "ratio": 2.2,
       "storms": 9,
       "caught": 3,
-      "dry": 0,
+      "dry": 9,
       "falseAlarm": 0
      },
      "nozawa": {
@@ -139,59 +139,59 @@
  "valley": {
   "judgedAgainst": {
    "jma-daily": 471,
-   "jma": 78
+   "jma": 87
   },
   "stormDays": 6,
   "sources": {
    "model:median": {
-    "n": 549,
-    "bias": 1.1,
+    "n": 558,
+    "bias": 1,
     "mae": 2.2,
-    "ratio": 0.5,
+    "ratio": 0.6,
     "storms": 33,
     "caught": 15,
-    "dry": 506,
-    "falseAlarm": 56,
+    "dry": 479,
+    "falseAlarm": 55,
     "byLead": {
      "1": {
-      "n": 84,
-      "bias": 0.1,
-      "mae": 1.4,
-      "ratio": 0.9,
+      "n": 85,
+      "bias": 0,
+      "mae": 1.5,
+      "ratio": 1,
       "storms": 6,
       "caught": 3,
-      "dry": 76,
+      "dry": 71,
       "falseAlarm": 3
      },
      "2": {
-      "n": 77,
-      "bias": 1,
+      "n": 78,
+      "bias": 0.9,
       "mae": 2.8,
       "ratio": 0.6,
       "storms": 6,
       "caught": 1,
-      "dry": 70,
+      "dry": 65,
       "falseAlarm": 7
      },
      "3-5": {
-      "n": 192,
+      "n": 195,
       "bias": 1.2,
-      "mae": 1.8,
-      "ratio": 0.4,
+      "mae": 1.9,
+      "ratio": 0.5,
       "storms": 9,
       "caught": 5,
-      "dry": 180,
+      "dry": 171,
       "falseAlarm": 18
      },
      "6-9": {
-      "n": 196,
+      "n": 200,
       "bias": 1.3,
       "mae": 2.5,
       "ratio": 0.5,
       "storms": 12,
       "caught": 6,
-      "dry": 180,
-      "falseAlarm": 28
+      "dry": 172,
+      "falseAlarm": 27
      }
     },
     "byMountain": {
@@ -202,14 +202,14 @@
       "ratio": 0.4,
       "storms": 9,
       "caught": 5,
-      "dry": 126,
-      "falseAlarm": 24
+      "dry": 117,
+      "falseAlarm": 23
      },
      "goryu": {
-      "n": 126,
-      "bias": 1.1,
-      "mae": 2.1,
-      "ratio": 0.5,
+      "n": 135,
+      "bias": 1,
+      "mae": 2,
+      "ratio": 0.6,
       "storms": 9,
       "caught": 5,
       "dry": 117,
@@ -222,7 +222,7 @@
       "ratio": 0.3,
       "storms": 0,
       "caught": 0,
-      "dry": 125,
+      "dry": 116,
       "falseAlarm": 11
      },
      "shiga": {
@@ -237,32 +237,32 @@
      },
      "iwatake": {
       "n": 6,
-      "bias": -3.3,
-      "mae": 4.3,
-      "ratio": 2.1,
+      "bias": -3.8,
+      "mae": 4.8,
+      "ratio": 2.3,
       "storms": 2,
       "caught": 0,
-      "dry": 4,
+      "dry": 1,
       "falseAlarm": 0
      },
      "tsugaike": {
       "n": 6,
-      "bias": -1.2,
-      "mae": 2.2,
-      "ratio": 1.4,
+      "bias": -1.7,
+      "mae": 2.7,
+      "ratio": 1.6,
       "storms": 2,
       "caught": 1,
-      "dry": 4,
+      "dry": 1,
       "falseAlarm": 0
      },
      "cortina": {
       "n": 6,
-      "bias": -1,
-      "mae": 2,
-      "ratio": 1.3,
+      "bias": -1.5,
+      "mae": 2.5,
+      "ratio": 1.5,
       "storms": 2,
       "caught": 2,
-      "dry": 4,
+      "dry": 1,
       "falseAlarm": 0
      }
     }
@@ -270,58 +270,58 @@
   }
  },
  "judgedAgainst": {
-  "resort": 42,
-  "tenki": 43
+  "resort": 60,
+  "tenki": 25
  },
  "sources": {
   "model:median": {
    "n": 85,
-   "bias": -3.4,
-   "mae": 5.8,
-   "ratio": 1.6,
+   "bias": -2.9,
+   "mae": 5.4,
+   "ratio": 1.5,
    "storms": 40,
    "caught": 21,
-   "dry": 36,
+   "dry": 45,
    "falseAlarm": 2,
    "byLead": {
     "1": {
      "n": 13,
-     "bias": -4.9,
-     "mae": 4.9,
-     "ratio": 2.5,
+     "bias": -4.5,
+     "mae": 4.5,
+     "ratio": 2.3,
      "storms": 6,
      "caught": 3,
-     "dry": 6,
+     "dry": 7,
      "falseAlarm": 0
     },
     "2": {
      "n": 13,
-     "bias": -5.8,
-     "mae": 5.8,
-     "ratio": 3.3,
+     "bias": -5.4,
+     "mae": 5.4,
+     "ratio": 3.1,
      "storms": 6,
      "caught": 1,
-     "dry": 6,
+     "dry": 7,
      "falseAlarm": 0
     },
     "6-9": {
      "n": 32,
-     "bias": -3.9,
-     "mae": 6.3,
-     "ratio": 1.7,
+     "bias": -3.2,
+     "mae": 6,
+     "ratio": 1.6,
      "storms": 16,
      "caught": 9,
-     "dry": 12,
+     "dry": 16,
      "falseAlarm": 2
     },
     "3-5": {
      "n": 27,
-     "bias": -1,
-     "mae": 5.5,
+     "bias": -0.5,
+     "mae": 5,
      "ratio": 1.1,
      "storms": 12,
      "caught": 8,
-     "dry": 12,
+     "dry": 15,
      "falseAlarm": 0
     }
    },
@@ -338,12 +338,12 @@
     },
     "goryu": {
      "n": 18,
-     "bias": -10.6,
-     "mae": 10.6,
-     "ratio": 2.5,
+     "bias": -8.1,
+     "mae": 8.8,
+     "ratio": 2.2,
      "storms": 9,
      "caught": 3,
-     "dry": 0,
+     "dry": 9,
      "falseAlarm": 0
     },
     "nozawa": {
@@ -422,7 +422,7 @@
     "said": "25–50 cm or more across Nagano and neighbouring prefectures, Sunday into Monday",
     "measured": {
      "happo": 10,
-     "goryu": 35,
+     "goryu": 30,
      "iwatake": 16,
      "tsugaike": 16,
      "nozawa": 15,
