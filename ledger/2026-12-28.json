@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-28",
+ "at": "2026-12-27T19:42:24.269Z",
+ "forecasts": {},
+ "observed": {
+  "happo": {
+   "tenki": {
+    "new24": 5,
+    "depth": 100,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Happo-one"
+   },
+   "jma:Hakuba village": {
+    "new24": 6,
+    "depth": 15,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "701 m"
+   }
+  },
+  "goryu": {
+   "resort": {
+    "new24": 1,
+    "depth": 80,
+    "at": "2026/12/28 04:08"
+   },
+   "tenki": {
+    "new24": 5,
+    "depth": 80,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Goryu"
+   },
+   "jma:Hakuba village": {
+    "new24": 6,
+    "depth": 15,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "701 m"
+   }
+  },
+  "iwatake": {
+   "tenki": {
+    "new24": 6,
+    "depth": 35,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Iwatake"
+   },
+   "jma:Hakuba village": {
+    "new24": 6,
+    "depth": 15,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "701 m"
+   }
+  },
+  "tsugaike": {
+   "tenki": {
+    "new24": 6,
+    "depth": 146,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Tsugaike"
+   },
+   "jma:Otari village": {
+    "new24": 0,
+    "depth": 22,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "553 m"
+   },
+   "jma:Hakuba village": {
+    "new24": 6,
+    "depth": 15,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "701 m"
+   }
+  },
+  "cortina": {
+   "resort": {
+    "new24": 10,
+    "depth": 110,
+    "at": "2026/12/28 04:09"
+   },
+   "jma:Otari village": {
+    "new24": 0,
+    "depth": 22,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "553 m"
+   }
+  },
+  "nozawa": {
+   "tenki": {
+    "new24": 0,
+    "depth": 60,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Nozawa Onsen"
+   },
+   "jma:Nozawa Onsen village": {
+    "new24": 0,
+    "depth": 18,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "576 m"
+   }
+  },
+  "shiga": {
+   "tenki": {
+    "new24": 0,
+    "depth": 40,
+    "at": "2026-12-28T00:00:00+09:00",
+    "note": "Yakebitai, Yokoteyama, Okushiga, Ichinose"
+   },
+   "jma:Kusatsu": {
+    "new24": 0,
+    "depth": 20,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "1224 m"
+   },
+   "jma:Sugadaira": {
+    "new24": 0,
+    "depth": 13,
+    "at": "2026-12-28T04:00:00+09:00",
+    "note": "1252 m"
+   }
+  }
+ }
+}
