@@ -1,79 +1,72 @@
 {
  "v": 1,
- "written": "2026-12-26T20:51:42Z",
- "writtenLabel": "Sun 27 Dec 05:51 JST",
- "headline": "35 cm at Nozawa; next round Monday night into Tuesday",
- "story": "Nozawa had its biggest fall of the season in the 24 hours to early Sunday: tenki.jp shows 35 cm (Nozawa village station 34) against our call of 16 and the models’ middle of 12, and Otari village below Tsugaike and Cortina measured 35 cm too; Hakuba’s slopes had 9–11 cm on tenki.jp (our call 10–13, models 4–9) and Shiga 5–12 cm. Today stays light, then the next round arrives Monday night into Tuesday: Snow-Forecast’s 2 am run has 22 then 29 cm at the top of Happo and 20 then 39 at Nozawa, more than the models’ middle (14 and 13 at Happo, 3 and 10 at Nozawa), and the models then bring a snowy 1–3 Jan. On the slopes Snow-Forecast still has the smallest bias (+1.6 cm/day) and caught 50 of 68 storm mountain-days, but runs high at Happo and Tsugaike and low at Nozawa and Shiga; ECMWF is the best single model (bias −4.1), and the models’ middle, over 355 mountain-days and 23 storm days, has called less than half of what fell.",
+ "written": "2026-12-27T20:50:15Z",
+ "writtenLabel": "Mon 28 Dec 05:50 JST",
+ "headline": "5–6 cm in Hakuba overnight; heavy snow Mon night to Tue",
+ "story": "In the 24 hours to early Monday tenki.jp measured 5–6 cm on Hakuba’s slopes (Hakuba village station 6), a little above our call of 3–4 and the models’ middle of 2–3, while Nozawa, Shiga and Otari village below Cortina had nothing. Snow returns Monday afternoon and is heaviest Monday night into Tuesday: we call about 30–40 cm over the two days in Hakuba and 34 at Nozawa, where Snow-Forecast’s 2 am run has 20 then 41 cm against the models’ 3 and 13; after a quiet Wednesday, New Year’s Day brings the next big round. On the slopes our own past calls have the smallest bias (−1.6 cm/day over 126 mountain-days) and ECMWF is the best single model (−2.1 over 147); Snow-Forecast caught the most storms (39 of 62 storm mountain-days) but runs high in Hakuba, and the models’ middle, over 418 mountain-days and 22 storm days, has called a little over half of what fell.",
  "measured": {
   "happo": {
-   "new24": 9,
+   "new24": 5,
    "depth": 100,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   },
   "goryu": {
-   "new24": 9,
+   "new24": 5,
    "depth": 80,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   },
   "iwatake": {
-   "new24": 11,
-   "depth": null,
+   "new24": 6,
+   "depth": 35,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   },
   "tsugaike": {
-   "new24": 11,
-   "depth": 128,
+   "new24": 6,
+   "depth": 146,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   },
   "cortina": {
-   "new24": 35,
+   "new24": 0,
    "depth": null,
    "src": "station",
-   "at": "2026-12-27T02:00:00+09:00"
+   "at": "2026-12-28T04:00:00+09:00"
   },
   "nozawa": {
-   "new24": 35,
-   "depth": 30,
+   "new24": 0,
+   "depth": 60,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   },
   "shiga": {
-   "new24": 12,
+   "new24": 0,
    "depth": 40,
    "src": "tenki.jp",
-   "at": "2026-12-27T00:00:00+09:00"
+   "at": "2026-12-28T00:00:00+09:00"
   }
  },
  "mountains": {
   "happo": {
-   "total10": 117,
-   "vsModels": "above the models’ middle",
-   "note": "A little more today; Monday night into Tuesday brings the next round, then a snowy New Year from 1 Jan.",
+   "total10": 132,
+   "vsModels": "in line with the models",
+   "note": "Snow from Monday afternoon, heaviest Monday night into Tuesday; next big round on New Year’s Day.",
    "days": [
     {
-     "date": "2026-12-27",
-     "cm": 4,
-     "low": 1,
-     "high": 10,
-     "why": "JMA model 16, Snow-Forecast 5, other models 1–6"
-    },
-    {
      "date": "2026-12-28",
-     "cm": 16,
-     "low": 8,
-     "high": 22,
-     "why": "Snow-Forecast 22, mostly Monday night; JMA model 21"
+     "cm": 15,
+     "low": 6,
+     "high": 24,
+     "why": "JMA and ECMWF 14, GFS 18, Snow-Forecast 24; Snow-Forecast has run high at Happo"
     },
     {
      "date": "2026-12-29",
      "cm": 18,
-     "low": 8,
-     "high": 29,
-     "why": "Snow-Forecast 29, JMA model 25, models’ middle 13"
+     "low": 9,
+     "high": 35,
+     "why": "JMA model 25, Snow-Forecast 35, models’ middle 14"
     },
     {
      "date": "2026-12-30",
@@ -83,70 +76,70 @@
     },
     {
      "date": "2026-12-31",
-     "cm": 6,
-     "low": 2,
-     "high": 10,
-     "why": "Snow-Forecast 8 on New Year’s Eve night, ICON 10"
+     "cm": 12,
+     "low": 3,
+     "high": 22,
+     "why": "ECMWF 21, GFS and GEM 15, JMA 3; a brief milder spell may trim it"
     },
     {
      "date": "2027-01-01",
-     "cm": 26,
-     "low": 9,
-     "high": 44,
-     "why": "Snow-Forecast 44, ECMWF and GFS 27–28; Snow-Forecast has run high at Happo, so nearer the models"
+     "cm": 24,
+     "low": 2,
+     "high": 50,
+     "why": "ECMWF 41, Snow-Forecast 53, tenki.jp 49 (Iwatake); JMA 2, so below the snowiest"
     },
     {
      "date": "2027-01-02",
-     "cm": 18,
-     "low": 3,
+     "cm": 12,
+     "low": 1,
      "high": 37,
-     "why": "GFS 33, ECMWF 27; JMA and GEM 3–7"
+     "why": "ECMWF and GFS 28, JMA and GEM 1–4"
     },
     {
      "date": "2027-01-03",
-     "cm": 12,
-     "low": 2,
-     "high": 22
+     "cm": 10,
+     "low": 1,
+     "high": 20
     },
     {
      "date": "2027-01-04",
-     "cm": 10,
+     "cm": 20,
      "low": 1,
-     "high": 30
+     "high": 37,
+     "why": "GFS 37, ECMWF 28, the other three 1–10"
     },
     {
      "date": "2027-01-05",
-     "cm": 6,
-     "low": 0,
+     "cm": 14,
+     "low": 1,
      "high": 21
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 6,
+     "low": 1,
+     "high": 28
     }
    ]
   },
   "goryu": {
-   "total10": 91,
+   "total10": 119,
    "vsModels": "above the models’ middle",
-   "note": "Light today, steady snow Monday night and Tuesday, more from 1 Jan; models have run well low here.",
+   "note": "Snow from Monday afternoon into Tuesday, then more from New Year’s Eve night; the models have run low here.",
    "days": [
-    {
-     "date": "2026-12-27",
-     "cm": 3,
-     "low": 1,
-     "high": 8,
-     "why": "JMA model 8, Snow-Forecast 5 at Hakuba47 (mid)"
-    },
     {
      "date": "2026-12-28",
      "cm": 13,
-     "low": 2,
-     "high": 18,
-     "why": "ECMWF 14, JMA 13; models have called about a third of what fell at Goryu"
+     "low": 4,
+     "high": 25,
+     "why": "ECMWF 14, GFS 10, Snow-Forecast 25 at Hakuba47 top; models have called about half of what fell here"
     },
     {
      "date": "2026-12-29",
      "cm": 16,
-     "low": 5,
-     "high": 25,
-     "why": "JMA model 15, ECMWF 10; scaled up for the models’ low record here"
+     "low": 6,
+     "high": 31,
+     "why": "ECMWF 16, JMA 14, Snow-Forecast 30–31"
     },
     {
      "date": "2026-12-30",
@@ -156,70 +149,142 @@
     },
     {
      "date": "2026-12-31",
-     "cm": 4,
-     "low": 1,
-     "high": 10
+     "cm": 10,
+     "low": 3,
+     "high": 21,
+     "why": "ECMWF 21, GEM 13, GFS 10"
     },
     {
      "date": "2027-01-01",
-     "cm": 18,
+     "cm": 22,
      "low": 1,
-     "high": 28,
-     "why": "ECMWF 27 (best model record at Goryu), ICON 18"
+     "high": 45,
+     "why": "ECMWF 41 (best model record at Goryu), Snow-Forecast 44–45, ICON 18"
     },
     {
      "date": "2027-01-02",
      "cm": 16,
-     "low": 1,
-     "high": 28,
-     "why": "ECMWF 27, GFS 20"
+     "low": 0,
+     "high": 30,
+     "why": "ECMWF 28, GFS 18"
     },
     {
      "date": "2027-01-03",
      "cm": 10,
      "low": 1,
-     "high": 20,
-     "why": "ECMWF 20"
+     "high": 17,
+     "why": "ECMWF 17, GFS 9"
     },
     {
      "date": "2027-01-04",
-     "cm": 6,
-     "low": 0,
-     "high": 23
+     "cm": 16,
+     "low": 1,
+     "high": 31
     },
     {
      "date": "2027-01-05",
-     "cm": 5,
+     "cm": 10,
      "low": 0,
-     "high": 21
+     "high": 19
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 6,
+     "low": 0,
+     "high": 15
     }
    ]
   },
   "iwatake": {
-   "total10": 109,
+   "total10": 143,
    "vsModels": "above the models’ middle",
-   "note": "Light today; Monday night and Tuesday bring 30 cm or more between them; Snow-Forecast snowiest for New Year’s Day.",
+   "note": "Snow returns Monday afternoon, heaviest Monday night and Tuesday; New Year’s Day looks the snowiest day.",
    "days": [
     {
-     "date": "2026-12-27",
-     "cm": 4,
-     "low": 1,
-     "high": 10,
-     "why": "JMA model 12, Snow-Forecast 5"
-    },
-    {
      "date": "2026-12-28",
-     "cm": 15,
-     "low": 7,
-     "high": 18,
-     "why": "Snow-Forecast 16, mostly Monday night; models 8–15"
+     "cm": 16,
+     "low": 6,
+     "high": 20,
+     "why": "Snow-Forecast 17, tenki.jp 15, GFS 18"
     },
     {
      "date": "2026-12-29",
-     "cm": 18,
-     "low": 8,
-     "high": 30,
-     "why": "Snow-Forecast 21, GFS 18, models’ middle 14"
+     "cm": 22,
+     "low": 10,
+     "high": 33,
+     "why": "Snow-Forecast 25, tenki.jp 33, models’ middle 17; Snow-Forecast has a good record here"
+    },
+    {
+     "date": "2026-12-30",
+     "cm": 1,
+     "low": 0,
+     "high": 4
+    },
+    {
+     "date": "2026-12-31",
+     "cm": 6,
+     "low": 2,
+     "high": 15
+    },
+    {
+     "date": "2027-01-01",
+     "cm": 26,
+     "low": 5,
+     "high": 49,
+     "why": "Snow-Forecast 43, tenki.jp 49, ECMWF 41, GFS 22"
+    },
+    {
+     "date": "2027-01-02",
+     "cm": 16,
+     "low": 1,
+     "high": 40,
+     "why": "ECMWF and GFS 28, tenki.jp 47; JMA and GEM 1–4"
+    },
+    {
+     "date": "2027-01-03",
+     "cm": 14,
+     "low": 1,
+     "high": 25
+    },
+    {
+     "date": "2027-01-04",
+     "cm": 22,
+     "low": 1,
+     "high": 40,
+     "why": "GFS 37, ECMWF 28, others 1–10"
+    },
+    {
+     "date": "2027-01-05",
+     "cm": 14,
+     "low": 1,
+     "high": 25
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 6,
+     "low": 1,
+     "high": 28
+    }
+   ]
+  },
+  "tsugaike": {
+   "total10": 163,
+   "vsModels": "in line with the models",
+   "note": "tenki.jp now shows 146 cm on the slopes; the resort page has been stuck at 120 cm since 24 Dec, so its track record here is unreliable.",
+   "days": [
+    {
+     "date": "2026-12-28",
+     "cm": 15,
+     "low": 6,
+     "high": 24,
+     "why": "JMA and ECMWF 14, GFS 18, Snow-Forecast 24"
+    },
+    {
+     "date": "2026-12-29",
+     "cm": 20,
+     "low": 9,
+     "high": 38,
+     "why": "JMA model 25, Snow-Forecast 38, models’ middle 19"
     },
     {
      "date": "2026-12-30",
@@ -229,329 +294,263 @@
     },
     {
      "date": "2026-12-31",
-     "cm": 3,
-     "low": 1,
-     "high": 7
-    },
-    {
-     "date": "2027-01-01",
-     "cm": 22,
-     "low": 9,
-     "high": 41,
-     "why": "Snow-Forecast 41, ECMWF 24, GFS 22"
-    },
-    {
-     "date": "2027-01-02",
-     "cm": 18,
-     "low": 3,
-     "high": 37,
-     "why": "GFS 33, ECMWF 27"
-    },
-    {
-     "date": "2027-01-03",
-     "cm": 12,
-     "low": 2,
-     "high": 22
-    },
-    {
-     "date": "2027-01-04",
      "cm": 10,
      "low": 1,
-     "high": 30
-    },
-    {
-     "date": "2027-01-05",
-     "cm": 6,
-     "low": 0,
-     "high": 21
-    }
-   ]
-  },
-  "tsugaike": {
-   "total10": 132,
-   "vsModels": "in line with the models",
-   "note": "A few cm today, Monday night and Tuesday the next round, then the snowiest stretch 1–3 Jan.",
-   "days": [
-    {
-     "date": "2026-12-27",
-     "cm": 4,
-     "low": 1,
-     "high": 12,
-     "why": "JMA model 18, others 2–6; models have run a little high at Tsugaike"
-    },
-    {
-     "date": "2026-12-28",
-     "cm": 15,
-     "low": 8,
-     "high": 26,
-     "why": "Snow-Forecast 26 (26 Dec run), JMA model 17"
-    },
-    {
-     "date": "2026-12-29",
-     "cm": 17,
-     "low": 8,
-     "high": 35,
-     "why": "JMA model 23, Snow-Forecast 35 (26 Dec run); both have run high here, so between"
-    },
-    {
-     "date": "2026-12-30",
-     "cm": 1,
-     "low": 0,
-     "high": 5
-    },
-    {
-     "date": "2026-12-31",
-     "cm": 4,
-     "low": 0,
-     "high": 9
+     "high": 21,
+     "why": "ECMWF 21, GFS and GEM 15, JMA 1"
     },
     {
      "date": "2027-01-01",
-     "cm": 22,
+     "cm": 28,
      "low": 7,
-     "high": 29,
-     "why": "ECMWF and GFS 27, ICON 21"
+     "high": 50,
+     "why": "ECMWF 41, JMA 29, Snow-Forecast 58"
     },
     {
      "date": "2027-01-02",
-     "cm": 27,
-     "low": 7,
-     "high": 40
+     "cm": 22,
+     "low": 1,
+     "high": 37
     },
     {
      "date": "2027-01-03",
-     "cm": 16,
-     "low": 9,
-     "high": 27
+     "cm": 15,
+     "low": 5,
+     "high": 20
     },
     {
      "date": "2027-01-04",
-     "cm": 12,
-     "low": 2,
-     "high": 30
+     "cm": 22,
+     "low": 3,
+     "high": 37,
+     "why": "GFS 37, ECMWF 28; JMA 8, ICON 3"
     },
     {
      "date": "2027-01-05",
-     "cm": 14,
-     "low": 1,
+     "cm": 18,
+     "low": 4,
      "high": 24
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 12,
+     "low": 1,
+     "high": 28
     }
    ]
   },
   "cortina": {
-   "total10": 147,
-   "vsModels": "above the models’ middle",
-   "note": "Otari village measured 35 cm in the past day; next round Monday night and Tuesday, more around 1–3 Jan.",
+   "total10": 168,
+   "vsModels": "in line with the models",
+   "note": "Otari village had nothing in the past day and the resort page hasn’t changed since 27 Dec; snow returns Monday night.",
    "days": [
     {
-     "date": "2026-12-27",
-     "cm": 5,
-     "low": 1,
-     "high": 12,
-     "why": "Snow-Forecast 6, JMA model 18, others 2–6"
-    },
-    {
      "date": "2026-12-28",
-     "cm": 18,
-     "low": 7,
-     "high": 20,
-     "why": "Snow-Forecast 19, mostly Monday night; models have run low at Cortina"
+     "cm": 17,
+     "low": 6,
+     "high": 22,
+     "why": "Snow-Forecast 18–21 (mid to top), mostly Monday night; GFS 18"
     },
     {
      "date": "2026-12-29",
      "cm": 22,
-     "low": 10,
-     "high": 30,
-     "why": "Snow-Forecast 27, JMA model 23, models’ middle 14"
+     "low": 9,
+     "high": 32,
+     "why": "Snow-Forecast 23–32, JMA model 25, models’ middle 17"
     },
     {
      "date": "2026-12-30",
      "cm": 1,
      "low": 0,
-     "high": 5
+     "high": 3
     },
     {
      "date": "2026-12-31",
-     "cm": 4,
-     "low": 0,
-     "high": 7
+     "cm": 8,
+     "low": 1,
+     "high": 16
     },
     {
      "date": "2027-01-01",
-     "cm": 22,
-     "low": 9,
-     "high": 29,
-     "why": "GFS 28, ECMWF 25; scaled up for the models’ low record here"
+     "cm": 28,
+     "low": 7,
+     "high": 50,
+     "why": "Snow-Forecast 40–50, ECMWF 41, JMA 26"
     },
     {
      "date": "2027-01-02",
-     "cm": 28,
-     "low": 7,
+     "cm": 24,
+     "low": 1,
      "high": 40,
-     "why": "GFS 33, JMA 31, ECMWF 27"
+     "why": "Snow-Forecast 40 at mid, ECMWF, GFS and JMA 28"
     },
     {
      "date": "2027-01-03",
-     "cm": 18,
-     "low": 9,
-     "high": 27,
-     "why": "JMA model 25, ECMWF 20"
+     "cm": 16,
+     "low": 5,
+     "high": 20
     },
     {
      "date": "2027-01-04",
-     "cm": 14,
-     "low": 2,
-     "high": 30
+     "cm": 22,
+     "low": 3,
+     "high": 37,
+     "why": "GFS 37, ECMWF 28; JMA 8, ICON 3"
     },
     {
      "date": "2027-01-05",
-     "cm": 15,
-     "low": 1,
+     "cm": 18,
+     "low": 4,
      "high": 24
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 12,
+     "low": 1,
+     "high": 28
     }
    ]
   },
   "nozawa": {
-   "total10": 93,
+   "total10": 106,
    "vsModels": "above the models’ middle",
-   "note": "Biggest fall of the season so far: 35 cm in the past day. Quiet today, then heavy snow Monday night into Tuesday.",
+   "note": "Nothing new in the past day; heavy snow Monday night into Tuesday, then again on New Year’s Day.",
    "days": [
-    {
-     "date": "2026-12-27",
-     "cm": 2,
-     "low": 0,
-     "high": 4,
-     "why": "Snow-Forecast 2"
-    },
     {
      "date": "2026-12-28",
      "cm": 10,
-     "low": 3,
+     "low": 1,
      "high": 20,
-     "why": "Snow-Forecast 20 Monday night, models’ middle 3; models have called under a third of what fell here"
+     "why": "Snow-Forecast 20 Monday night, models 1–5; models have called less than half of what fell here"
     },
     {
      "date": "2026-12-29",
-     "cm": 25,
-     "low": 10,
-     "high": 39,
-     "why": "Snow-Forecast 39, models 4–12; Snow-Forecast has the better record at Nozawa"
+     "cm": 24,
+     "low": 7,
+     "high": 41,
+     "why": "Snow-Forecast 41, GFS 18, JMA 15, models’ middle 13"
     },
     {
      "date": "2026-12-30",
-     "cm": 2,
+     "cm": 3,
      "low": 0,
      "high": 6
     },
     {
      "date": "2026-12-31",
-     "cm": 1,
+     "cm": 2,
      "low": 0,
-     "high": 2
+     "high": 5
     },
     {
      "date": "2027-01-01",
-     "cm": 18,
-     "low": 5,
-     "high": 35,
-     "why": "Snow-Forecast 35, GFS 18, GEM 12"
+     "cm": 24,
+     "low": 9,
+     "high": 41,
+     "why": "Snow-Forecast 41, JMA model 22, GFS 18"
     },
     {
      "date": "2027-01-02",
-     "cm": 10,
-     "low": 3,
-     "high": 23,
-     "why": "JMA model 23, GFS 13"
+     "cm": 14,
+     "low": 1,
+     "high": 32,
+     "why": "Snow-Forecast 32 on Saturday night, JMA model 19"
     },
     {
      "date": "2027-01-03",
-     "cm": 12,
-     "low": 1,
-     "high": 22,
-     "why": "JMA model 22, GEM 10"
+     "cm": 10,
+     "low": 2,
+     "high": 18,
+     "why": "JMA model 16, GEM 11"
     },
     {
      "date": "2027-01-04",
-     "cm": 7,
-     "low": 0,
-     "high": 15
+     "cm": 6,
+     "low": 1,
+     "high": 10
     },
     {
      "date": "2027-01-05",
      "cm": 6,
+     "low": 1,
+     "high": 13
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 7,
      "low": 0,
-     "high": 14
+     "high": 25
     }
    ]
   },
   "shiga": {
-   "total10": 34,
+   "total10": 46,
    "vsModels": "above the models’ middle",
-   "note": "5–12 cm in the past day; dry today and Monday, the next round Tuesday, light snow into New Year.",
+   "note": "Dry in the past day; the next round is Tuesday, with more on New Year’s Day. Every source has run low here.",
    "days": [
-    {
-     "date": "2026-12-27",
-     "cm": 1,
-     "low": 0,
-     "high": 2
-    },
     {
      "date": "2026-12-28",
      "cm": 3,
      "low": 0,
      "high": 6,
-     "why": "Snow-Forecast 3 at Okushiga Monday night (25 Dec run)"
+     "why": "Snow-Forecast 3–5 Monday night"
     },
     {
      "date": "2026-12-29",
-     "cm": 12,
+     "cm": 14,
      "low": 4,
-     "high": 26,
-     "why": "Snow-Forecast 26 at Okushiga, 17 at Yokoteyama (25–26 Dec runs), GFS 8; models have called under a third of what fell here"
+     "high": 24,
+     "why": "Snow-Forecast 12–21 across Shiga’s areas, GFS 12; models have called about a fifth of what fell here"
     },
     {
      "date": "2026-12-30",
      "cm": 1,
      "low": 0,
-     "high": 2
-    },
-    {
-     "date": "2026-12-31",
-     "cm": 2,
-     "low": 0,
      "high": 4
     },
     {
-     "date": "2027-01-01",
-     "cm": 7,
+     "date": "2026-12-31",
+     "cm": 4,
      "low": 1,
      "high": 12,
-     "why": "GFS 10, GEM 5; scaled up for the models’ low record here"
+     "why": "GEM 12, Snow-Forecast 3–4"
+    },
+    {
+     "date": "2027-01-01",
+     "cm": 14,
+     "low": 3,
+     "high": 29,
+     "why": "Snow-Forecast 18–29, ECMWF and ICON 11"
     },
     {
      "date": "2027-01-02",
      "cm": 3,
      "low": 0,
-     "high": 6
+     "high": 8
     },
     {
      "date": "2027-01-03",
      "cm": 2,
      "low": 0,
-     "high": 9,
-     "why": "ECMWF 9"
+     "high": 5
     },
     {
      "date": "2027-01-04",
      "cm": 2,
      "low": 0,
-     "high": 6
+     "high": 7
     },
     {
      "date": "2027-01-05",
      "cm": 1,
      "low": 0,
-     "high": 5
+     "high": 3
+    },
+    {
+     "date": "2027-01-06",
+     "cm": 2,
+     "low": 0,
+     "high": 13
     }
    ]
   }
@@ -559,68 +558,56 @@
  "sources": [
   {
    "name": "Models (ECMWF, GFS, GEM, JMA, ICON)",
-   "date": "2026-12-27",
-   "call": "Run of 02:38 JST 27 Dec: middle of 9–14 cm on Monday and again on Tuesday in Hakuba but only 3 and 10 at Nozawa and 2 and 5 at Shiga, then 12–27 cm a day in Hakuba on 1–3 Jan with ECMWF and GFS snowiest.",
+   "date": "2026-12-28",
+   "call": "Run of 04:41 JST 28 Dec: middle of 9–14 cm Monday and 10–19 Tuesday in Hakuba, 3 and 13 at Nozawa, 2 and 7 at Shiga; ECMWF has 41 cm on New Year’s Day in Hakuba, JMA under 3 at Happo, Goryu and Iwatake.",
    "url": null
   },
   {
-   "name": "Snow-Forecast.com, Happo-one top (issued 2 am 27 Dec)",
-   "date": "2026-12-27",
-   "call": "5 cm today, 22 Monday (18 of it at night), 29 Tuesday, dry Wednesday, 8 on New Year’s Eve night and 44 on New Year’s Day.",
-   "url": "https://se.snow-forecast.com/resorts/Happo-One/6day/top"
+   "name": "Snow-Forecast.com, Nozawa Onsen top (issued 2 am 28 Dec)",
+   "date": "2026-12-28",
+   "call": "20 cm Monday (19 of it overnight), 41 Tuesday, dry Wednesday, 41 on New Year’s Day and 32 on 2 Jan.",
+   "url": "https://snow-forecast.com/resorts/Nozawa-Onsen/6day/top"
   },
   {
-   "name": "Snow-Forecast.com, Hakuba Iwatake top (issued 2 am 27 Dec)",
-   "date": "2026-12-27",
-   "call": "5 cm today, 16 Monday, 21 Tuesday, then 41 on New Year’s Day.",
-   "url": "https://gr.snow-forecast.com/resorts/HakubaIwatake/6day/top"
+   "name": "Snow-Forecast.com, Hakuba47 top (issued 2 am 28 Dec)",
+   "date": "2026-12-28",
+   "call": "25 cm Monday, mostly overnight, 31 Tuesday, 10 on New Year’s Eve night, 44 on 1 Jan and 54 on 2 Jan.",
+   "url": "https://www.snow-forecast.com/resorts/Hakuba47/6day/top"
   },
   {
-   "name": "Snow-Forecast.com, Nozawa Onsen top (issued 2 am 27 Dec)",
-   "date": "2026-12-27",
-   "call": "2 cm today, 20 Monday (19 at night), 39 Tuesday, dry 30–31 Dec, 35 on New Year’s Day.",
-   "url": "https://se.snow-forecast.com/resorts/Nozawa-Onsen/6day/top"
+   "name": "Snow-Forecast.com, Cortina mid (issued 2 am 28 Dec)",
+   "date": "2026-12-28",
+   "call": "18 cm Monday, 23 Tuesday, 9 on New Year’s Eve night, then 40 on each of 1 and 2 Jan.",
+   "url": "https://cz.snow-forecast.com/resorts/HakubaCortinaKokusai/6day/mid"
   },
   {
-   "name": "Snow-Forecast.com, Cortina top (issued 2 am 27 Dec)",
+   "name": "Snow-Forecast.com, Happo, Iwatake, Tsugaike and Shiga tops (run read at 22:07 JST 27 Dec)",
    "date": "2026-12-27",
-   "call": "6 cm today, 19 Monday (mostly at night), 27 Tuesday; later days could not be read cleanly.",
-   "url": "https://cz.snow-forecast.com/resorts/HakubaCortinaKokusai/6day/top"
-  },
-  {
-   "name": "Snow-Forecast.com, Hakuba47 mid (issued 2 am 27 Dec)",
-   "date": "2026-12-27",
-   "call": "5 cm today; later days could not be read.",
-   "url": "https://snow-forecast.com/resorts/Hakuba47/6day/mid/1000"
-  },
-  {
-   "name": "Snow-Forecast.com, Tsugaike top (issued 8 am 26 Dec, newest we could read)",
-   "date": "2026-12-26",
-   "call": "5 cm Sunday, 26 Monday (22 at night), 35 Tuesday, then little to 31 Dec.",
+   "call": "Monday 17–24 cm in Hakuba and 3–5 at Shiga, Tuesday 25–38 in Hakuba and 12–21 at Shiga, then 43–58 in Hakuba and 18–29 at Shiga on New Year’s Day.",
    "url": "https://www.snow-forecast.com/resorts/TsugaikeKogen/6day/top"
   },
   {
-   "name": "Snow-Forecast.com, Shiga: Okushiga (25 Dec run) and Yokoteyama (26 Dec run) top",
-   "date": "2026-12-26",
-   "call": "Dry Sunday, little Monday, then Tuesday 26 cm at Okushiga and about 17 at Yokoteyama; the 27 Dec runs could not be read.",
-   "url": "https://www.snow-forecast.com/resorts/Yokoteyama/6day/top"
-  },
-  {
-   "name": "tenki.jp, Hakuba Iwatake ski page (forecast of 17:00 25 Dec, newest we could read)",
-   "date": "2026-12-25",
-   "call": "5 cm Sunday, 9 Monday, 38 Tuesday, then 43, 48 and 32 cm on 1–3 Jan.",
+   "name": "tenki.jp, Hakuba Iwatake ski page (forecast of 15:00 27 Dec)",
+   "date": "2026-12-27",
+   "call": "15 cm Monday (snow from the afternoon), 33 Tuesday, 4 Wednesday, then 42–49 cm a day from 1 to 4 Jan.",
    "url": "https://tenki.jp/season/ski/3/23/15132/"
   },
   {
-   "name": "Weathernews",
+   "name": "SnowBrains (ECMWF-based)",
+   "date": "2026-12-25",
+   "call": "20–30 cm at Happo by Tuesday morning and 11–17 more during Tuesday, 39–60 cm in Hakuba Monday afternoon to Wednesday; a stronger signal for heavy snow around New Year’s Day after a brief mild spell Thursday.",
+   "url": "https://snowbrains.com/snowbrains-forecast-japans-best-powder-shifts-from-kiroro-monday-to-hakuba-tuesday/"
+  },
+  {
+   "name": "NHK",
    "date": "2026-12-26",
-   "call": "Heavy snow warning for the Sea of Japan side to Sunday morning, with 20–50 cm more across Hokuriku and the north; no Nagano figures.",
-   "url": "https://weathernews.jp/news/202612/260021"
+   "call": "Heavy snow expected mainly in the mountains of Nagano and Niigata under a strong winter pattern; no amounts in the readable part.",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de97976"
   },
   {
    "name": "OpenSnow Japan Daily Snow",
    "date": "2026-12-25",
-   "call": "Winter monsoon gets going this weekend with several cold storms, central Honshu favoured, lasting into the first week of January; no amounts in the readable text.",
+   "call": "An extended stormy stretch, with central Honshu set to benefit most and the pattern lasting into the first week of January; no Nagano figures in the free part.",
    "url": "https://opensnow.com/dailysnow/japan/post/45920"
   }
  ]
