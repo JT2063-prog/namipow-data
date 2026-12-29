@@ -69,7 +69,8 @@ async function main() {
   let tenki = prevD && prevD.tenki || {}, amedas = prevD && prevD.amedas || {};
   try { const t = await OBS.getTenki(); if (Object.values(t).some(a => a.length)) tenki = t; } catch (e) { console.log('tenki', e.message); }
   try { const a = await OBS.getAmedas(); if (Object.keys(a).length) amedas = a; } catch (e) { console.log('amedas', e.message); }
-  fs.writeFileSync('depth.json', JSON.stringify({ at: now, today, model, official, history, tenki, amedas }));
+  const spots = require('./lib/spots').merge((prevD && prevD.spots) || {}, official, now);
+  fs.writeFileSync('depth.json', JSON.stringify({ at: now, today, model, official, history, spots, tenki, amedas }));
   console.log('forecast', resorts.map(r => r.key + ':' + r.source + (r.keptFrom ? '(kept ' + r.keptFrom + ')' : '')).join(' '), '| depth ok');
 }
 // The previous five-model forecast for one mountain, trimmed to today onwards, if it is under 24 hours old.
