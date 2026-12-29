@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "at": "2026-12-28T22:22:56.343Z",
+ "at": "2026-12-29T04:25:40.090Z",
  "forecasts": {
   "happo": {
    "model:median": {
@@ -604,16 +604,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-28"
    },
    "tenki": {
-    "new24": 18,
-    "depth": 105,
+    "new24": 26,
+    "depth": 155,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Happo-one"
    },
    "jma:Hakuba village": {
-    "new24": 25,
-    "depth": 36,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 33,
+    "depth": 43,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "701 m"
+   },
+   "resort": {
+    "new24": 40,
+    "depth": 155,
+    "at": "2026/12/29 08:07"
    }
   },
   "goryu": {
@@ -626,18 +631,18 @@
    "resort": {
     "new24": 35,
     "depth": 100,
-    "at": "2026/12/29 07:08"
+    "at": "2026/12/29 13:08"
    },
    "tenki": {
-    "new24": 18,
-    "depth": 80,
+    "new24": 26,
+    "depth": 100,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Goryu"
    },
    "jma:Hakuba village": {
-    "new24": 25,
-    "depth": 36,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 33,
+    "depth": 43,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "701 m"
    }
   },
@@ -649,16 +654,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-28"
    },
    "tenki": {
-    "new24": 24,
+    "new24": 35,
     "depth": 35,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Iwatake"
    },
    "jma:Hakuba village": {
-    "new24": 25,
-    "depth": 36,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 33,
+    "depth": 43,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "701 m"
+   },
+   "resort": {
+    "new24": 20,
+    "depth": 60,
+    "at": "2026/12/29 07:45"
    }
   },
   "tsugaike": {
@@ -669,21 +679,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-28"
    },
    "tenki": {
-    "new24": 24,
+    "new24": 35,
     "depth": 150,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Tsugaike"
    },
    "jma:Otari village": {
-    "new24": 23,
-    "depth": 42,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 24,
+    "depth": 40,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "553 m"
    },
    "jma:Hakuba village": {
-    "new24": 25,
-    "depth": 36,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 33,
+    "depth": 43,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "701 m"
    }
   },
@@ -697,12 +707,12 @@
    "resort": {
     "new24": 30,
     "depth": 120,
-    "at": "2026/12/29 07:09"
+    "at": "2026/12/29 13:09"
    },
    "jma:Otari village": {
-    "new24": 23,
-    "depth": 42,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 24,
+    "depth": 40,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "553 m"
    }
   },
@@ -716,18 +726,18 @@
    "resort": {
     "new24": 20,
     "depth": 70,
-    "at": "12/29 07:13"
+    "at": "12/29 12:22"
    },
    "tenki": {
-    "new24": 13,
-    "depth": 45,
+    "new24": 15,
+    "depth": 65,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Nozawa Onsen"
    },
    "jma:Nozawa Onsen village": {
-    "new24": 13,
-    "depth": 26,
-    "at": "2026-12-29T07:00:00+09:00",
+    "new24": 14,
+    "depth": 24,
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "576 m"
    }
   },
@@ -739,7 +749,7 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-28"
    },
    "tenki": {
-    "new24": 3,
+    "new24": 5,
     "depth": 40,
     "at": "2026-12-29T00:00:00+09:00",
     "note": "Yakebitai, Yokoteyama, Okushiga, Ichinose"
@@ -747,13 +757,13 @@
    "jma:Kusatsu": {
     "new24": 1,
     "depth": 18,
-    "at": "2026-12-29T07:00:00+09:00",
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "1224 m"
    },
    "jma:Sugadaira": {
     "new24": 0,
     "depth": 13,
-    "at": "2026-12-29T07:00:00+09:00",
+    "at": "2026-12-29T13:00:00+09:00",
     "note": "1252 m"
    }
   }
