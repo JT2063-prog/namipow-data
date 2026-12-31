@@ -1,155 +1,156 @@
 {
   "v": 1,
-  "written": "2026-12-24T08:45:35Z",
-  "writtenLabel": "Thu 24 Dec",
+  "written": "2026-12-31T08:48:00Z",
+  "writtenLabel": "Thu 31 Dec",
   "week": {
-    "from": "2026-12-28",
-    "to": "2027-01-03",
-    "label": "Mon 28 Dec – Sun 3 Jan"
+    "from": "2027-01-04",
+    "to": "2027-01-10",
+    "label": "Mon 4 – Sun 10 Jan"
   },
-  "headline": "Cold, snowy New Year week; JMA flags heavy snow",
-  "story": "The weekend cold outbreak should leave a much deeper base, and snow keeps going Monday into Tuesday, about 10 cm a day up top in Hakuba. Wednesday is the coldest and mostly dry, near −15° up top by night. Lighter snow returns on New Year’s Eve, then more on New Year’s Day and Saturday, most at Tsugaike, Cortina and Nozawa; the freezing level stays at or below about 1,100 m, so no rain even at Iwatake and Cortina. JMA has flagged a rare, once-in-ten-years heavy-snow risk on the Japan Sea side from about 30–31 Dec, so totals could run well above the middle call, and strong winter winds may close upper lifts at times.",
+  "headline": "Deep and cold after the New Year storm; more snow Mon–Tue",
+  "story": "The week starts on top of a big New Year storm, and snow keeps falling Monday into Tuesday, about 10 cm a day up top in Hakuba and most at Tsugaike and Cortina. Wednesday and Thursday turn lighter and very cold, down to about −18° up top on Thursday night, then Friday and Saturday bring only small top-ups, with Nozawa catching the most on Saturday. The freezing level stays at or below about 800 m all week, so no rain anywhere, even at Iwatake and Cortina; Sunday is beyond the models, and the cold may ease a little from the weekend. The models are modest, but JMA has a once-in-ten-years heavy-snow notice for northern Nagano from about 3 Jan and the Grasshopper expects much more early in the week, so totals could run well above the middle call, and strong winds may hold upper lifts at times.",
   "agree": "agree it stays cold, split on how much snow",
   "days": [
     {
-      "d": "2026-12-28",
+      "d": "2027-01-04",
       "icon": "snow",
       "word": "Snowy",
-      "note": "~10 cm up top"
+      "note": "heaviest overnight"
     },
     {
-      "d": "2026-12-29",
+      "d": "2027-01-05",
       "icon": "snow",
       "word": "More snow",
-      "note": "fresh on top of fresh"
+      "note": "fresh on a deep base"
     },
     {
-      "d": "2026-12-30",
+      "d": "2027-01-06",
+      "icon": "cold",
+      "word": "Cold",
+      "note": "light snow, windy at Nozawa"
+    },
+    {
+      "d": "2027-01-07",
       "icon": "cold",
       "word": "Very cold",
-      "note": "mostly dry, −15° at night"
+      "note": "−18° up top at night"
     },
     {
-      "d": "2026-12-31",
+      "d": "2027-01-08",
+      "icon": "cloud",
+      "word": "Quiet",
+      "note": "little new snow"
+    },
+    {
+      "d": "2027-01-09",
       "icon": "snow",
       "word": "Light snow",
-      "note": "heavy-snow risk builds"
+      "note": "most at Nozawa"
     },
     {
-      "d": "2027-01-01",
-      "icon": "snow",
-      "word": "Snow",
-      "note": "most at Tsugaike, Nozawa"
-    },
-    {
-      "d": "2027-01-02",
-      "icon": "snow",
-      "word": "Snowy",
-      "note": "up to ~15 cm in places"
-    },
-    {
-      "d": "2027-01-03",
+      "d": "2027-01-10",
       "icon": "unknown",
       "word": "Beyond models",
-      "note": "JMA: heavy snow risk"
+      "note": "cold may ease a bit"
     }
   ],
   "mountains": {
     "happo": {
-      "cm": 36,
-      "low": 2,
-      "high": 118,
-      "flakes": 3,
-      "note": "Snow Mon–Tue and New Year; models Mon–Sat only",
+      "cm": 33,
+      "low": 3,
+      "high": 97,
+      "flakes": 4,
+      "note": "Fresh Mon–Tue on a deep New Year base; models Mon–Sat only",
       "best": [
-        "Tue: fresh after two snowy days",
-        "Sat: new snow up top"
+        "Tue: fresh after Mon night’s snow",
+        "Mon: storm leftovers plus new snow"
       ],
       "skip": [
-        "Wed: bitter cold, little new snow"
+        "Fri: little new snow"
       ]
     },
     "goryu": {
-      "cm": 25,
-      "low": 1,
-      "high": 87,
+      "cm": 24,
+      "low": 2,
+      "high": 74,
       "flakes": 3,
-      "note": "Steady top-ups, less than Tsugaike",
+      "note": "Top-ups Mon–Tue, less than Tsugaike",
       "best": [
         "Tue: fresh after Monday’s snow",
-        "Sat: a little more snow"
+        "Mon: deep after the weekend"
       ],
       "skip": [
-        "Wed: coldest day, little new snow"
+        "Fri: little new snow"
       ]
     },
     "iwatake": {
-      "cm": 39,
+      "cm": 31,
       "low": 2,
-      "high": 129,
+      "high": 98,
       "flakes": 3,
-      "note": "Cold enough for snow to the base all week",
+      "note": "Cold to the base all week, no rain",
       "best": [
         "Tue: fresh, best day",
-        "Sat: new snow"
-      ],
-      "skip": []
-    },
-    "tsugaike": {
-      "cm": 61,
-      "low": 10,
-      "high": 145,
-      "flakes": 4,
-      "note": "Deepest in Hakuba, biggest New Year snow",
-      "best": [
-        "Tue: deep after Mon–Tue snow",
-        "Sat: fresh after New Year snow",
-        "Fri: snowy New Year’s Day"
+        "Mon: new snow on a fresh base"
       ],
       "skip": [
-        "Wed: coldest day"
+        "Thu: bitter cold"
+      ]
+    },
+    "tsugaike": {
+      "cm": 46,
+      "low": 15,
+      "high": 114,
+      "flakes": 4,
+      "note": "Most in Hakuba with Cortina; JMA sees most here",
+      "best": [
+        "Tue: deep after Mon–Tue snow",
+        "Sat: more snow up top"
+      ],
+      "skip": [
+        "Fri: quietest day"
       ]
     },
     "cortina": {
-      "cm": 63,
-      "low": 10,
-      "high": 145,
+      "cm": 46,
+      "low": 12,
+      "high": 111,
       "flakes": 4,
-      "note": "Snow all week; base was nil, check it’s open",
+      "note": "Now 150 cm and open on part of its lifts",
       "best": [
-        "Tue: fresh after Monday",
-        "Sat: New Year snow piles up"
+        "Tue: deep after Mon–Tue snow",
+        "Sat: fresh top-up"
       ],
       "skip": [
-        "Wed: very cold"
+        "Fri: quietest day"
       ]
     },
     "nozawa": {
-      "cm": 48,
-      "low": 2,
-      "high": 102,
+      "cm": 29,
+      "low": 3,
+      "high": 71,
       "flakes": 4,
-      "note": "Snow Tue and New Year; JMA risk adds upside",
+      "note": "Snow Tue and Sat; JMA notice adds upside",
       "best": [
-        "Wed: fresh after Tuesday’s snow",
-        "Sat: after New Year’s Day snow"
+        "Tue: fresh after Mon–Tue snow",
+        "Sun: after Saturday’s snow"
       ],
       "skip": [
-        "Mon: lightest snow of the week"
+        "Wed: windy, little new snow"
       ]
     },
     "shiga": {
-      "cm": 12,
+      "cm": 7,
       "low": 0,
-      "high": 48,
+      "high": 29,
       "flakes": 2,
-      "note": "Least snow, but cold all week",
+      "note": "Least snow, but cold and dry all week",
       "best": [
         "Tue: a few fresh cm",
-        "Sat: light top-up"
+        "Mon: soft after New Year snow"
       ],
       "skip": [
-        "Wed: very cold, dry"
+        "Wed: windy and cold"
       ]
     }
   },
@@ -157,8 +158,8 @@
     {
       "name": "NamiPow models",
       "kind": "model",
-      "date": "24 Dec",
-      "call": "Cold all week with no rain; snow Monday and Tuesday, a dry very cold Wednesday, then more from New Year’s Day, most at Tsugaike, Cortina and Nozawa, though GFS runs far higher than JMA.",
+      "date": "31 Dec",
+      "call": "Cold all week with no rain; snow Monday and Tuesday, most at Tsugaike and Cortina, then light top-ups, with ECMWF and GFS well above JMA in Hakuba and JMA highest at Nozawa.",
       "url": null,
       "mountains": [
         "all"
@@ -167,9 +168,9 @@
     {
       "name": "JMA 1-month outlook",
       "kind": "official",
-      "date": "24 Dec",
-      "call": "Colder than normal nationwide up to New Year with the winter pattern strengthening, near- to above-normal Hokuriku snow, then milder in mid-January.",
-      "url": "https://weathernews.jp/news/202612/240151/",
+      "date": "31 Dec",
+      "call": "Colder than normal in early January with a strong winter pattern and above-normal Hokuriku snow, then temperatures rising from mid-month and well above normal later.",
+      "url": "https://weathernews.jp/news/202612/310171/",
       "mountains": [
         "all"
       ]
@@ -177,29 +178,39 @@
     {
       "name": "JMA early warning: heavy snow",
       "kind": "official",
-      "date": "24 Dec",
-      "call": "Warns of a once-in-ten-years heavy-snow risk on the Japan Sea side from about 30–31 Dec, with Kanto-Koshin (including Nagano) among the regions named.",
-      "url": "https://news.yahoo.co.jp/articles/0ad1ad879a4b171aef2a05a88e8a2e9a6a46fe42",
+      "date": "28 Dec",
+      "call": "Flags a once-in-ten-years heavy-snow risk from about 3 Jan for northern Nagano, meaning five-day snowfall of nearly double normal or more.",
+      "url": "https://www.nbs-tv.co.jp/news/articles/?cid=31421",
       "mountains": [
         "all"
       ]
     },
     {
-      "name": "tenki.jp 1-month forecast",
-      "kind": "forecaster",
-      "date": "24 Dec",
-      "call": "Severe cold over New Year with widespread heavy snow possible, then warmer than normal by mid-January.",
-      "url": "https://news.yahoo.co.jp/articles/21c181be800a9f4b0d14f816de62ec79cb9a5bc4",
-      "mountains": [
-        "all"
-      ]
-    },
-    {
-      "name": "SBC (JMA Nagano)",
+      "name": "JMA 3-month outlook",
       "kind": "official",
-      "date": "24 Dec",
-      "call": "Warning-level snow possible to Saturday evening, up to about 40 cm around Nakano–Iiyama and 30 cm in the Hakuba-area mountains.",
-      "url": "https://news.yahoo.co.jp/articles/28a39fe5ebd4ba19d876430f1455d98ec1df585d",
+      "date": "22 Dec",
+      "call": "January to March likely milder than normal for Kanto-Koshin, with Hokuriku snowfall leaning below normal.",
+      "url": "https://www.japow-now.com/en/outlook",
+      "mountains": [
+        "all"
+      ]
+    },
+    {
+      "name": "tenki.jp",
+      "kind": "forecaster",
+      "date": "31 Dec",
+      "call": "A winter storm on 1–2 Jan with heavy snow in Nagano, cold air pulsing in after that, and some relief from the cold around the 9 Jan long weekend.",
+      "url": "https://tenki.jp/forecaster/deskpart/2026/12/31/41842.html",
+      "mountains": [
+        "all"
+      ]
+    },
+    {
+      "name": "Grasshopper",
+      "kind": "forecaster",
+      "date": "31 Dec",
+      "call": "A big New Year storm then sea-effect snow on central Honshu, with around half a metre to a metre or more possible from 4 to 6 Jan and snow easing by Sunday 10 Jan.",
+      "url": "https://www.mountainwatch.com/grasshopper/",
       "mountains": [
         "all"
       ]
@@ -207,19 +218,31 @@
     {
       "name": "OpenSnow",
       "kind": "forecaster",
-      "date": "23 Dec",
-      "call": "A run of storms for central Honshu: one from Christmas night, another around the 29th and a third around New Year’s Day.",
-      "url": "https://opensnow.com/dailysnow/japan/post/45862",
+      "date": "29 Dec",
+      "call": "Central Honshu was hit hard by the last storm, with another big one due from New Year’s Eve night.",
+      "url": "https://opensnow.com/dailysnow/japan/post/46060",
       "mountains": [
         "all"
       ]
     },
     {
-      "name": "Grasshopper",
-      "kind": "none",
-      "date": "24 Dec",
-      "call": "This week’s Japan forecast was published but could not be read for this Outlook.",
-      "url": "https://www.mountainwatch.com/grasshopper/",
+      "name": "SnowBrains",
+      "kind": "forecaster",
+      "date": "27 Dec",
+      "call": "Last call: about 50–60 cm at Happo-one and 40–50 cm at Nozawa for 28–30 Dec, then another round from New Year’s Day.",
+      "url": "https://snowbrains.com/snowbrains-forecast-up-to-63-cm-for-japan-as-hakuba-leads-tuesdays-powder-chase/",
+      "mountains": [
+        "happo",
+        "nozawa",
+        "shiga"
+      ]
+    },
+    {
+      "name": "PeakVisor (ECMWF)",
+      "kind": "forecaster",
+      "date": "31 Dec",
+      "call": "Over a metre fell in Hakuba in the three days to 30 Dec, with roughly another metre possible in Hakuba and about 65 cm at Nozawa and Shiga by Friday evening.",
+      "url": "https://peakvisor.com/snow-report/japan",
       "mountains": [
         "all"
       ]
@@ -227,8 +250,8 @@
     {
       "name": "Hakuba Valley official",
       "kind": "official",
-      "date": "24 Dec",
-      "call": "Tsuga-no-mori 120 cm, Hakuba47 top 75, Kurobishi 65, Alps-daira 60 cm; Cortina still reports no base.",
+      "date": "31 Dec",
+      "call": "Happo-one Kurobishi 200 cm and most lifts running; Cortina 150 cm with part of its lifts open.",
       "url": "https://www.hakubavalley.com/en/weather_en/detail_happo_en/",
       "mountains": [
         "happo",
@@ -239,13 +262,15 @@
       ]
     },
     {
-      "name": "PeakVisor (ECMWF)",
-      "kind": "forecaster",
-      "date": "17 Dec",
-      "call": "Last call: Hakuba up to about 29 cm by 18 Dec with a snow line near 1,300 m; Nozawa and Shiga only a few centimetres.",
-      "url": "https://peakvisor.com/snow-report/japan",
+      "name": "Japow-now",
+      "kind": "report",
+      "date": "31 Dec",
+      "call": "Season snowfall to 30 Dec: Hakuba 145 cm (about average), Nozawa 101 cm (well under its 228 cm average).",
+      "url": "https://www.japow-now.com/en/outlook",
       "mountains": [
-        "all"
+        "happo",
+        "goryu",
+        "nozawa"
       ]
     },
     {
@@ -270,74 +295,92 @@
         "tsugaike",
         "nozawa"
       ]
-    },
-    {
-      "name": "SnowBrains",
-      "kind": "forecaster",
-      "date": "26 Nov",
-      "call": "Last call: up to about 80 cm at Happo-one in the 28–30 Nov storm; no newer Honshu forecast found.",
-      "url": "https://snowbrains.com/snowbrains-forecast-japans-weekend-storm-could-bring-80-cm-to-hakuba/",
-      "mountains": [
-        "happo",
-        "nozawa",
-        "shiga"
-      ]
-    },
-    {
-      "name": "Japow-now",
-      "kind": "report",
-      "date": "to 9 Dec",
-      "call": "Last call: season so far Hakuba 68 cm (average 28), Nozawa 23 cm (average 38).",
-      "url": "https://www.japow-now.com/en/outlook",
-      "mountains": [
-        "happo",
-        "goryu",
-        "nozawa"
-      ]
     }
   ],
   "track": [
     {
+      "week": "28 Dec–3 Jan",
+      "mountain": "happo",
+      "called": 36,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "goryu",
+      "called": 25,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "iwatake",
+      "called": 39,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "tsugaike",
+      "called": 61,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "cortina",
+      "called": 63,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "nozawa",
+      "called": 48,
+      "fell": null
+    },
+    {
+      "week": "28 Dec–3 Jan",
+      "mountain": "shiga",
+      "called": 12,
+      "fell": null
+    },
+    {
       "week": "21–27 Dec",
       "mountain": "happo",
       "called": 5,
-      "fell": null
+      "fell": 22
     },
     {
       "week": "21–27 Dec",
       "mountain": "goryu",
       "called": 1,
-      "fell": null
+      "fell": 22
     },
     {
       "week": "21–27 Dec",
       "mountain": "iwatake",
       "called": 2,
-      "fell": null
+      "fell": 22
     },
     {
       "week": "21–27 Dec",
       "mountain": "tsugaike",
       "called": 13,
-      "fell": null
+      "fell": 22
     },
     {
       "week": "21–27 Dec",
       "mountain": "cortina",
       "called": 14,
-      "fell": null
+      "fell": 37
     },
     {
       "week": "21–27 Dec",
       "mountain": "nozawa",
       "called": 10,
-      "fell": null
+      "fell": 34
     },
     {
       "week": "21–27 Dec",
       "mountain": "shiga",
       "called": 2,
-      "fell": null
+      "fell": 13
     },
     {
       "week": "14–20 Dec",
