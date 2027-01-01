@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "at": "2026-12-31T21:22:44.930Z",
+ "at": "2027-01-01T03:15:39.343Z",
  "forecasts": {
   "happo": {
    "model:median": {
@@ -677,16 +677,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 200,
+    "new24": 3,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Happo-one"
    },
    "jma:Hakuba village": {
-    "new24": 0,
-    "depth": 27,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 33,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "701 m"
+   },
+   "resort": {
+    "new24": 0,
+    "depth": 180,
+    "at": "2027/01/01 07:25"
    }
   },
   "goryu": {
@@ -697,16 +702,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 130,
+    "new24": 3,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Goryu"
    },
    "jma:Hakuba village": {
-    "new24": 0,
-    "depth": 27,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 33,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "701 m"
+   },
+   "resort": {
+    "new24": 5,
+    "depth": 130,
+    "at": "2027/01/01 09:51"
    }
   },
   "iwatake": {
@@ -717,16 +727,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 60,
+    "new24": 9,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Iwatake"
    },
    "jma:Hakuba village": {
-    "new24": 0,
-    "depth": 27,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 33,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "701 m"
+   },
+   "resort": {
+    "new24": 3,
+    "depth": 80,
+    "at": "2027/01/01 08:00"
    }
   },
   "tsugaike": {
@@ -737,21 +752,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 170,
+    "new24": 9,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Tsugaike"
    },
    "jma:Otari village": {
-    "new24": 0,
-    "depth": 33,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 36,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "553 m"
    },
    "jma:Hakuba village": {
-    "new24": 0,
-    "depth": 27,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 33,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "701 m"
    }
   },
@@ -764,13 +779,13 @@
    },
    "resort": {
     "new24": 0,
-    "depth": 150,
-    "at": "2027/01/01 06:09"
+    "depth": 140,
+    "at": "2027/01/01 12:09"
    },
    "jma:Otari village": {
-    "new24": 0,
-    "depth": 33,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 6,
+    "depth": 36,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "553 m"
    }
   },
@@ -782,16 +797,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 70,
+    "new24": 2,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Nozawa Onsen"
    },
    "jma:Nozawa Onsen village": {
-    "new24": 1,
-    "depth": 28,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 5,
+    "depth": 30,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "576 m"
+   },
+   "resort": {
+    "new24": 1,
+    "depth": 80,
+    "at": "01/01 10:41"
    }
   },
   "shiga": {
@@ -802,21 +822,21 @@
     "note": "resort depth via Snow-Forecast, last snow 2026-12-30"
    },
    "tenki": {
-    "new24": 0,
-    "depth": 60,
+    "new24": 2,
+    "depth": null,
     "at": "2027-01-01T00:00:00+09:00",
     "note": "Yakebitai, Yokoteyama, Okushiga, Ichinose"
    },
    "jma:Kusatsu": {
-    "new24": 0,
-    "depth": 25,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 1,
+    "depth": 26,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "1224 m"
    },
    "jma:Sugadaira": {
-    "new24": 0,
-    "depth": 16,
-    "at": "2027-01-01T06:00:00+09:00",
+    "new24": 3,
+    "depth": 18,
+    "at": "2027-01-01T12:00:00+09:00",
     "note": "1252 m"
    }
   }
