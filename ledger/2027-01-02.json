@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "at": "2027-01-02T02:56:01.451Z",
+ "at": "2027-01-02T06:00:38.425Z",
  "forecasts": {
   "happo": {
    "model:median": {
@@ -675,15 +675,15 @@
  "observed": {
   "happo": {
    "tenki": {
-    "new24": 35,
+    "new24": 24,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Happo-one"
    },
    "jma:Hakuba village": {
-    "new24": 33,
-    "depth": 56,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 20,
+    "depth": 53,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "701 m"
    },
    "sf-report": {
@@ -695,15 +695,15 @@
   },
   "goryu": {
    "tenki": {
-    "new24": 35,
+    "new24": 24,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Goryu"
    },
    "jma:Hakuba village": {
-    "new24": 33,
-    "depth": 56,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 20,
+    "depth": 53,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "701 m"
    },
    "resort": {
@@ -720,15 +720,15 @@
   },
   "iwatake": {
    "tenki": {
-    "new24": 30,
+    "new24": 20,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Iwatake"
    },
    "jma:Hakuba village": {
-    "new24": 33,
-    "depth": 56,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 20,
+    "depth": 53,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "701 m"
    },
    "resort": {
@@ -745,21 +745,21 @@
   },
   "tsugaike": {
    "tenki": {
-    "new24": 30,
+    "new24": 20,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Tsugaike"
    },
    "jma:Otari village": {
-    "new24": 36,
-    "depth": 60,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 22,
+    "depth": 63,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "553 m"
    },
    "jma:Hakuba village": {
-    "new24": 33,
-    "depth": 56,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 20,
+    "depth": 53,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "701 m"
    },
    "sf-report": {
@@ -773,12 +773,12 @@
    "resort": {
     "new24": 40,
     "depth": 180,
-    "at": "2027/01/02 11:09"
+    "at": "2027/01/02 14:09"
    },
    "jma:Otari village": {
-    "new24": 36,
-    "depth": 60,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 22,
+    "depth": 63,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "553 m"
    },
    "sf-report": {
@@ -790,21 +790,21 @@
   },
   "nozawa": {
    "tenki": {
-    "new24": 29,
+    "new24": 18,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Nozawa Onsen"
    },
    "jma:Nozawa Onsen village": {
-    "new24": 33,
-    "depth": 51,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 21,
+    "depth": 55,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "576 m"
    },
    "resort": {
     "new24": 35,
-    "depth": 110,
-    "at": "01/02 11:14"
+    "depth": 115,
+    "at": "01/02 13:02"
    },
    "sf-report": {
     "new24": 43,
@@ -815,21 +815,21 @@
   },
   "shiga": {
    "tenki": {
-    "new24": 22,
+    "new24": 11,
     "depth": null,
     "at": "2027-01-02T00:00:00+09:00",
     "note": "Yakebitai, Yokoteyama, Okushiga, Ichinose"
    },
    "jma:Kusatsu": {
-    "new24": 18,
+    "new24": 13,
     "depth": 38,
-    "at": "2027-01-02T11:00:00+09:00",
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "1224 m"
    },
    "jma:Sugadaira": {
-    "new24": 16,
-    "depth": 30,
-    "at": "2027-01-02T11:00:00+09:00",
+    "new24": 10,
+    "depth": 31,
+    "at": "2027-01-02T14:00:00+09:00",
     "note": "1252 m"
    },
    "sf-report": {
